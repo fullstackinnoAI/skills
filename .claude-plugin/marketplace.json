@@ -1,0 +1,8 @@
+{
+  "plugins": [
+    {
+      "name": "fullstackinno-skills",
+      "source": "./plugin.json"
+    }
+  ]
+}
