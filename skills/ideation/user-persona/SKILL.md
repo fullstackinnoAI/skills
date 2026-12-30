@@ -1,16 +1,51 @@
 ---
 name: user-persona
-description: 基于调研数据创建用户画像，定义目标用户的行为模式、目标和痛点
-disable-model-invocation: true
+description: "用户画像制定。当需要知道谁在什么场景遇到问题时使用。从原始行为记录归纳触发事件、替代方式、代价与反例，分开使用者、购买者和送礼人。"
 ---
 
-# User Persona 👤
+# 用户画像制定
 
-基于用户调研数据创建用户画像。将真实用户的共性特征抽象为可操作的半虚构角色。
+设计思维 · 主责 · 分析+产出 · Think / Prove / Continue
 
----
+## 输入与适用范围
 
-## 执行流程
+取访谈、行为记录或订单样本及使用场景。缺直接证据时只生成待验证画像，并列出招募对象与核验问题。
+
+沿用项目已有材料和约束。任务边界清楚时直接完成，只询问会改变结果的缺项。记录来源、日期、适用人群和版本。分清事实、假设、已确认决策和未知，不把示例、估计或模拟当作真实数据。
+
+## 工作方法
+
+1. 按触发事件、使用频率、替代方式、受限条件和期望结果分群，区分使用者、购买者与审批者的目标。
+2. 为每组写一次典型任务经过，记录具体行为、阻碍、付出与成功标准。引用真实材料须脱敏并保留来源编号。
+3. 比较组间差异，说明差异如何改变产品、渠道或服务选择，列出不符合画像的样本及可能需要拆分的条件。
+
+## 有缺口才调用
+
+只选与本轮结果直接相关的项，已有合适材料就跳过。使用宿主提供的调用方式，或读取下列相对路径中的原文按其方法处理。缺少能力时列明未执行项。不要递归回调已处理同一问题的入口。跨板块仅委托所需片段，完成后交还主责。
+
+| 条件 | 技能 | 结果视图 |
+|---|---|---|
+| 还不知道用户的实际处境 | [`empathy-interview`](../../../skills/ideation/empathy-interview/SKILL.md) | 访谈时间轴 |
+| 有公开评论或导出评价，需要确定要追问的痛点 | [`review-mining`](../../../skills/ideation/review-mining/SKILL.md) | 评论分布图 |
+| 已有访谈、评论、市场材料或售后工单 | [`research-synthesis`](../../../skills/spark/research-synthesis/SKILL.md) | 证据矩阵 |
+| 已有特定人群和任务，需要定位体验断点 | [`customer-journey-map`](../../../skills/ideation/customer-journey-map/SKILL.md) | 体验地图 |
+| 已有可以被推翻的痛点假设 | [`problem-interview`](../../../skills/validation/problem-interview/SKILL.md) | 行为证据链 |
+| 用户对象已明确但缺试用者、门店或渠道商 | [`first-customer-discovery`](../../../skills/business/first-customer-discovery/SKILL.md) | 首客筛选图 |
+| 已有目标画像，需模拟不同情境并寻找反例 | [`simulated-user-interviews`](../../../skills/ideation/simulated-user-interviews/SKILL.md) | 模拟访谈与反证矩阵 |
+
+## 交付与检查
+
+从原始行为记录归纳触发事件、替代方式、代价与反例，分开使用者、购买者和送礼人。
+
+移除不影响决策的人口标签和虚构引语。若两组画像导出完全相同的设计选择，说明合并或保留的理由。
+
+交付时附上**行为画像卡**。以触发、行动、替代方案、成本、反例分区，可配匿名情境插画。直接给出可见图形与简短文字说明。流程和结构用 SVG、Mermaid 或可读的图表。数值、文字与标签从证据绘制，标明单位、样本和未知。场景、外观和分镜在图片生成可用时生成并标注为概念示意。无图片能力时绘制线框或结构图，并列出尚未制作的素材。图形不得替代原始凭据或实测。
+
+用一句话说明结论、未验证项和停止原因。记录本轮实际用到的技能和未执行项。达到本次目标就停，禁止自动发信、同步、公开发布、下单、收款或部署，除非任务已明确授权相应动作。
+
+## 可选参考模板
+
+以下为原库方法示例，按需节选。示例数值、问题数量、推荐步骤与后续动作均非默认要求。以本任务、前述规则及真实样本为准。
 
 ### 第一步：收集原始数据
 
@@ -107,7 +142,7 @@ disable-model-invocation: true
 - ❌ Persona 描述太泛（「25-35岁互联网用户」= 没有用）
 - ❌ 创建完就束之高阁，不在后续决策中使用
 
-## 推荐下一步
+## 方法参考
 
-→ `customer-journey-map`：绘制 Persona 的用户旅程
-→ `value-proposition`：为 Persona 设计价值主张
+- [shawnpang · user-research-synthesis](https://github.com/shawnpang/startup-founder-skills/blob/4ad31b43eef3ae3755cc57ec7e435dab4699ab44/skills/user-research-synthesis/SKILL.md)
+- [Jakeschincariol · founder-consumer](https://github.com/Jakeschincariol/founder-skill/blob/fd9385b0cfe1b96bebce3898fbd506d73eff5a9d/skills/founder-consumer/SKILL.md)

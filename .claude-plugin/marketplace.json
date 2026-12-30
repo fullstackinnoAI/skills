@@ -1,8 +1,13 @@
 {
+  "name": "fullstackinno",
+  "owner": {
+    "name": "Fullstackinno"
+  },
   "plugins": [
     {
       "name": "fullstackinno-skills",
-      "source": "./plugin.json"
+      "source": "./",
+      "description": "全栈创业技能库，覆盖设计思维、精益创业、产品思维、工程管理、创业经营与内容创业"
     }
   ]
 }

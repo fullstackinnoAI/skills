@@ -1,16 +1,48 @@
 ---
 name: landing-page-mvp
-description: 设计并验证落地页 MVP，用极低成本测试价值主张是否打动目标用户
-disable-model-invocation: true
+description: "Landing Page MVP。当测试定位、报价或真实行动意愿时使用。读取价值主张和轻量设计规范，交页面文案、原型、CTA、事件表和结果记录。"
 ---
 
-# Landing Page MVP 🌐
+# Landing Page MVP
 
-落地页 MVP。在写任何代码之前，用一个网页测试你的价值主张能否让用户愿意「点击那个按钮」。
+精益创业 · 交付 · 产出+收集 · Think / Build / Prove / Ship
 
----
+## 输入与适用范围
 
-## 执行流程
+明确目标访客、单一承诺、真实交付状态和希望观察的行动。缺渠道或判断标准时输出待测草稿，列出待定项。
+
+沿用项目已有材料和约束。任务边界清楚时直接完成，只询问会改变结果的缺项。记录来源、日期、适用人群和版本。分清事实、假设、已确认决策和未知，不把示例、估计或模拟当作真实数据。
+
+## 工作方法
+
+1. 围绕一个主行动设计首屏、使用场景、可信依据、价格条件和疑问解答。清楚区分概念、候补登记和实际可售。
+2. 写出表单最少字段、用途说明、提交成功、重复与失败状态。定义曝光、点击、有效提交的触发时机和去重方式。
+3. 按渠道和页面版本记录独立合格访客、有效行动及时间窗，事先约定最低样本和判断阈值。公开投放或收款另需授权。
+
+## 有缺口才调用
+
+只选与本轮结果直接相关的项，已有合适材料就跳过。使用宿主提供的调用方式，或读取下列相对路径中的原文按其方法处理。缺少能力时列明未执行项。不要递归回调已处理同一问题的入口。跨板块仅委托所需片段，完成后交还主责。
+
+| 条件 | 技能 | 结果视图 |
+|---|---|---|
+| 某个人群为什么需要这个产品仍不明确 | [`value-proposition`](../../../skills/product/value-proposition/SKILL.md) | 价值主张画布 |
+| 需要一致的视觉、交互或界面交接 | [`design-system`](../../../skills/product/design-system/SKILL.md) | 设计规范样张 |
+| 内容主体已定，需要适配媒介 | [`content-packaging`](../../../skills/content/content-packaging/SKILL.md) | 封面与版式对照 |
+| 一次试验、迭代或增长实验产生数据 | [`build-measure-learn`](../../../skills/growth/build-measure-learn/SKILL.md) | 学习闭环图 |
+
+## 交付与检查
+
+读取价值主张和轻量设计规范，交页面文案、原型、CTA、事件表和结果记录。
+
+核验主行动承诺与后续交付一致，排除内部访问和重复提交。点击、登记、预约与真实付款必须分别解释。
+
+交付时附上**首屏线框和转化漏斗**。用绘图排主张、证据、CTA 和状态，可用生成图演示场景，每层注明事件与分母。直接给出可见图形与简短文字说明。流程和结构用 SVG、Mermaid 或可读的图表。数值、文字与标签从证据绘制，标明单位、样本和未知。场景、外观和分镜在图片生成可用时生成并标注为概念示意。无图片能力时绘制线框或结构图，并列出尚未制作的素材。图形不得替代原始凭据或实测。
+
+用一句话说明结论、未验证项和停止原因。记录本轮实际用到的技能和未执行项。达到本次目标就停，禁止自动发信、同步、公开发布、下单、收款或部署，除非任务已明确授权相应动作。
+
+## 可选参考模板
+
+以下为原库方法示例，按需节选。示例数值、问题数量、推荐步骤与后续动作均非默认要求。以本任务、前述规则及真实样本为准。
 
 ### 第一步：明确测试目标
 
@@ -118,7 +150,7 @@ disable-model-invocation: true
   - [ ] 内容营销（写一篇相关文章引流）
   - [ ] 付费广告测试（¥500-1000 小预算）
 
-目标：至少 200-500 个独立访客才能得到有意义的数据
+目标：示例流量区间 200–500 位独立访客，实际样本按目标精度和基线估算
 ```
 
 ---
@@ -127,10 +159,13 @@ disable-model-invocation: true
 
 - ❌ 落地页做得太精致反而像真产品（用户以为产品已经做好了）
 - ❌ CTA 文案模糊（「了解更多」不如「加入等待名单」明确）
-- ❌ 流量太少就下结论（< 100 访客的数据没有统计意义）
+- ❌ 样本不足或偏差过大时直接下结论
 - ❌ 用虚假承诺或过度宣传（会损害后续用户信任）
 
-## 推荐下一步
+## 方法参考
 
-→ `concierge-mvp`：用人工服务验证更深层假设
-→ `mvp-scope`：转化验证通过后，定义开发 MVP 范围
+- [phuryn · brainstorm-experiments-new](https://github.com/phuryn/pm-skills/blob/main/pm-product-discovery/skills/brainstorm-experiments-new/SKILL.md)
+- [Jakeschincariol · founder-launch](https://github.com/Jakeschincariol/founder-skill/blob/fd9385b0cfe1b96bebce3898fbd506d73eff5a9d/skills/founder-launch/SKILL.md)
+- [samuelcastro · idea-validation](https://github.com/samuelcastro/startup-skills/blob/cea4ddfb2434038e896e7b738d6f51f7f34922a6/idea-validation/SKILL.md)
+- [Superforge · conversion-patterns.md](https://github.com/takaoumehara/superforge-skill/blob/3f34a3ee30b7eb2da2d29dfb85864b932ab9e06d/skills/superforge-biz/references/conversion-patterns.md)
+- [Superforge · superforge-scroll](https://github.com/takaoumehara/superforge-skill/blob/3f34a3ee30b7eb2da2d29dfb85864b932ab9e06d/skills/superforge-scroll/SKILL.md)

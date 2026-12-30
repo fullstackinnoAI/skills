@@ -1,16 +1,48 @@
 ---
 name: pivot-or-persevere
-description: 转型还是坚持的决策框架，基于验证数据做出结构化的战略决策
-disable-model-invocation: true
+description: "继续、转向、补证或停止。当实验结束、成本越界或出现有力反证时使用。对照预设标准，列结果、偏差、可逆下一步与待确认决策。"
 ---
 
-# Pivot or Persevere 🔄
+# 继续、转向、补证或停止
 
-转型还是坚持决策框架。这是精益创业中最关键的决策时刻 —— 基于验证数据，决定是继续当前方向还是战略性转型。
+精益创业 · 主责 · 分析+产出 · Think / Prove / Continue
 
----
+## 输入与适用范围
 
-## 执行流程
+取得原假设、事前判据、实际结果及剩余资源。缺原始数据或阈值时明确探索性质，先说明还不能判断什么。
+
+沿用项目已有材料和约束。任务边界清楚时直接完成，只询问会改变结果的缺项。记录来源、日期、适用人群和版本。分清事实、假设、已确认决策和未知，不把示例、估计或模拟当作真实数据。
+
+## 工作方法
+
+1. 先核验样本匹配、观察周期、数据遗漏与异常流量。区分假设受挫、执行失败、测量故障和样本不足。
+2. 分别列出继续、改变一个关键变量、补证和停止的证据、反证、机会成本与可逆性，说明哪些认识仍可保留。
+3. 给出一项建议及推翻建议的条件，标明待决策人、下一轮投入上限和复查时点。转向时保留原版本作对照。
+
+## 有缺口才调用
+
+只选与本轮结果直接相关的项，已有合适材料就跳过。使用宿主提供的调用方式，或读取下列相对路径中的原文按其方法处理。缺少能力时列明未执行项。不要递归回调已处理同一问题的入口。跨板块仅委托所需片段，完成后交还主责。
+
+| 条件 | 技能 | 结果视图 |
+|---|---|---|
+| 一次试验、迭代或增长实验产生数据 | [`build-measure-learn`](../../../skills/growth/build-measure-learn/SKILL.md) | 学习闭环图 |
+| 新项目、恢复会话、数据或版本发生变化 | [`project-context`](../../../skills/meta/project-context/SKILL.md) | 项目证据图 |
+| 只有点子、多条路径或方向不清 | [`ideation`](../../../skills/ideation/ideation/SKILL.md) | 机会分支图 |
+| 功能很多或尚未界定首轮投入 | [`mvp-scope`](../../../skills/build/mvp-scope/SKILL.md) | 首版范围图 |
+
+## 交付与检查
+
+对照预设标准，列结果、偏差、可逆下一步与待确认决策。
+
+确保结论能追溯到试验前的标准，遗漏或矛盾有说明。证据不足不能自动视为失败，投入过多也不是继续理由。
+
+交付时附上**决策树**。按支持、反证、资料不足、成本越界分别画出下一步。直接给出可见图形与简短文字说明。流程和结构用 SVG、Mermaid 或可读的图表。数值、文字与标签从证据绘制，标明单位、样本和未知。场景、外观和分镜在图片生成可用时生成并标注为概念示意。无图片能力时绘制线框或结构图，并列出尚未制作的素材。图形不得替代原始凭据或实测。
+
+用一句话说明结论、未验证项和停止原因。记录本轮实际用到的技能和未执行项。达到本次目标就停，禁止自动发信、同步、公开发布、下单、收款或部署，除非任务已明确授权相应动作。
+
+## 可选参考模板
+
+以下为原库方法示例，按需节选。示例数值、问题数量、推荐步骤与后续动作均非默认要求。以本任务、前述规则及真实样本为准。
 
 ### 第一步：收集决策依据
 
@@ -135,7 +167,8 @@ disable-model-invocation: true
 - ❌ 每遇到一点挫折就 Pivot（耐心是战略的一部分）
 - ❌ Pivot 得太猛，把之前验证过的东西全扔掉
 
-## 推荐下一步
+## 方法参考
 
-→ `assumption-testing`：如果转型，为新的方向设计实验
-→ `mvp-scope`：如果坚持，进入构建阶段
+- [samuelcastro · founder-playbook](https://github.com/samuelcastro/startup-skills/blob/cea4ddfb2434038e896e7b738d6f51f7f34922a6/founder-playbook/SKILL.md)
+- [ferdinandobons · startup-design](https://github.com/ferdinandobons/startup-skill/blob/a5f97c317b93caedbb49d28f20e9ec283b2ec087/startup-design/SKILL.md)
+- [Superforge · market-sizing.md](https://github.com/takaoumehara/superforge-skill/blob/3f34a3ee30b7eb2da2d29dfb85864b932ab9e06d/skills/superforge-biz/references/market-sizing.md)

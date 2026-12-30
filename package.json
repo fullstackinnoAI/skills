@@ -1,8 +1,7 @@
 {
   "name": "fullstackinno-skills",
-  "version": "1.0.0",
-  "description": "从0到1的创业方法论技能库 — 设计思维 × 产品思维 × 精益创业 × 敏捷开发",
-  "main": "index.js",
+  "version": "1.1.0",
+  "description": "全栈创业技能库，覆盖设计思维、精益创业、产品思维、工程管理、创业经营与内容创业",
   "scripts": {
     "link": "bash scripts/link-skills.sh"
   },
@@ -21,6 +20,6 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/fullstackinno/skills.git"
+    "url": "https://github.com/fullstackinnoAI/skills.git"
   }
 }

@@ -1,16 +1,50 @@
 ---
 name: go-to-market
-description: 制定市场进入策略，定义目标细分市场、定位、渠道和发布节奏
-disable-model-invocation: true
+description: "上市、渠道与推广策略。当要确定第一批客户、主渠道和发布节奏时使用。按直销、经销、众筹或服务试单选一条主路径，列价格、承诺依据、成本、目标和停损。"
 ---
 
-# Go-To-Market Strategy 🚀
+# 上市、渠道与推广策略
 
-市场进入策略。从「产品做完了」到「第一批用户在用」之间的完整路径规划。
+创业经营 · 主责 · 分析+产出 · Think / Prove / Ship / Continue
 
----
+## 输入与适用范围
 
-## 执行流程
+明确首批客群、购买场景、产品可用范围、价格、区域、预算和履约上限。渠道表现未知时把选择标为待测假设。
+
+沿用项目已有材料和约束。任务边界清楚时直接完成，只询问会改变结果的缺项。记录来源、日期、适用人群和版本。分清事实、假设、已确认决策和未知，不把示例、估计或模拟当作真实数据。
+
+## 工作方法
+
+1. 还原从问题出现到首次获得价值的路径，标记谁使用、谁决策、谁付款及每一步阻力，据此写出可验证的卖点和首批邀约。
+2. 按目标人群可达性、验证速度、成本与交付能力比较候选渠道。选择一个主渠道和备选渠道，设计小批试放的名单标准与节奏。
+3. 排出触达、演示、试用、成交和激活的执行表，逐步写明负责人、预算、事件分母和复盘时间，预设停投、改版或扩大条件。
+
+## 有缺口才调用
+
+只选与本轮结果直接相关的项，已有合适材料就跳过。使用宿主提供的调用方式，或读取下列相对路径中的原文按其方法处理。缺少能力时列明未执行项。不要递归回调已处理同一问题的入口。跨板块仅委托所需片段，完成后交还主责。
+
+| 条件 | 技能 | 结果视图 |
+|---|---|---|
+| 用户对象已明确但缺试用者、门店或渠道商 | [`first-customer-discovery`](../../../skills/business/first-customer-discovery/SKILL.md) | 首客筛选图 |
+| 换人群、品类、定价层或市场 | [`product-positioning`](../../../skills/product/product-positioning/SKILL.md) | 定位对比图 |
+| 需要持续经营账号、专题或品牌内容 | [`content-planning`](../../../skills/content/content-planning/SKILL.md) | 栏目内容日历 |
+| 已有选题或素材，要做具体稿件 | [`content-production`](../../../skills/content/content-production/SKILL.md) | 内容分镜与版式 |
+| 软件首发、硬件首批或版本升级 | [`launch-checklist`](../../../skills/launch/launch-checklist/SKILL.md) | 发布就绪图 |
+| 同一内容需适配不同平台、受众或时长 | [`content-distribution`](../../../skills/content/content-distribution/SKILL.md) | 平台分发矩阵 |
+
+## 交付与检查
+
+按直销、经销、众筹或服务试单选一条主路径，列价格、承诺依据、成本、目标和停损。
+
+检查从获客承诺到库存、客服和退换货能否兑现。单次曝光激增不算可重复获客，交付受限时给出限量或延期方案。
+
+交付时附上**市场进入路径图**。展示人群、主渠道、触点、成交动作、履约及退出条件。直接给出可见图形与简短文字说明。流程和结构用 SVG、Mermaid 或可读的图表。数值、文字与标签从证据绘制，标明单位、样本和未知。场景、外观和分镜在图片生成可用时生成并标注为概念示意。无图片能力时绘制线框或结构图，并列出尚未制作的素材。图形不得替代原始凭据或实测。
+
+用一句话说明结论、未验证项和停止原因。记录本轮实际用到的技能和未执行项。达到本次目标就停，禁止自动发信、同步、公开发布、下单、收款或部署，除非任务已明确授权相应动作。
+
+## 可选参考模板
+
+以下为原库方法示例，按需节选。示例数值、问题数量、推荐步骤与后续动作均非默认要求。以本任务、前述规则及真实样本为准。
 
 ### 第一步：定义滩头阵地
 
@@ -108,7 +142,9 @@ Day 30 指标：WAU ≥ [N]，D7 留存 ≥ [%]，NPS ≥ [分数]
 - ❌ 用「病毒传播」替代营销策略
 - ❌ 发布前不收集反馈就直接全量推广
 
-## 推荐下一步
+## 方法参考
 
-→ `launch-checklist`：上线前的最终检查
-→ `north-star-metric`：定义核心增长指标
+- [samuelcastro · go-to-market](https://github.com/samuelcastro/startup-skills/blob/main/go-to-market/SKILL.md)
+- [Jakeschincariol · founder-launch](https://github.com/Jakeschincariol/founder-skill/blob/fd9385b0cfe1b96bebce3898fbd506d73eff5a9d/skills/founder-launch/SKILL.md)
+- [noique · crowdfunding-launch.md](https://github.com/noique/cross-border-ecommerce-skills/blob/main/brand-strategy/crowdfunding-launch.md)
+- [Superforge · customer-acquisition.md](https://github.com/takaoumehara/superforge-skill/blob/3f34a3ee30b7eb2da2d29dfb85864b932ab9e06d/skills/superforge-biz/references/customer-acquisition.md)

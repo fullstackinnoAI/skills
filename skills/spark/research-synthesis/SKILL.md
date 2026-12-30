@@ -1,16 +1,52 @@
 ---
 name: research-synthesis
-description: 信息整合与洞察提炼，将碎片化信息转化为结构化知识和可行动洞察
-disable-model-invocation: true
+description: "资料综合与反馈归纳。当已有访谈、评论、市场材料或售后工单时使用。去重、按版本与人群聚类，列出处、频次分母、严重性、冲突与可用洞察。"
 ---
 
-# Research Synthesis 🔬
+# 资料综合与反馈归纳
 
-信息整合与洞察提炼。把 scattered information 转化为 structured knowledge —— 这是从「收集了很多东西」到「真正理解了这件事」的桥梁。
+全栈创业总控 · 主责 · 分析+产出 · Think / Build / Prove / Ship / Continue
 
----
+## 输入与适用范围
 
-## 执行流程
+取得要支持的决策和资料原文或可追溯摘录。缺原始材料时列出可回答的问题与证据缺口，暂停定论。
+
+沿用项目已有材料和约束。任务边界清楚时直接完成，只询问会改变结果的缺项。记录来源、日期、适用人群和版本。分清事实、假设、已确认决策和未知，不把示例、估计或模拟当作真实数据。
+
+## 证据边界
+
+模拟角色、模型推测和角色扮演的引语另存为假设。不得进入真人访谈人数、痛点频次、付费率或验证评分。可以借用模拟产生的问题，再向真人核查。
+
+## 工作方法
+
+1. 把每条观察拆成来源、时间、对象、情境、行为和后果，对同一事件的转载去重，保留原句位置。
+2. 按行为模式聚类，区分观察与解释。为每个主题找反例和相反解释，检查样本是否集中在单一渠道。
+3. 把主题写成可被推翻的判断，注明证据覆盖范围、置信理由及会改变的决策，优先安排能消除分歧的调查。
+
+## 有缺口才调用
+
+只选与本轮结果直接相关的项，已有合适材料就跳过。使用宿主提供的调用方式，或读取下列相对路径中的原文按其方法处理。缺少能力时列明未执行项。不要递归回调已处理同一问题的入口。跨板块仅委托所需片段，完成后交还主责。
+
+| 条件 | 技能 | 结果视图 |
+|---|---|---|
+| 出现零散想法、口述或现场观察 | [`information-capture`](../../../skills/spark/information-capture/SKILL.md) | 线索卡 |
+| 已有具体页面需要留证 | [`web-clipper`](../../../skills/spark/web-clipper/SKILL.md) | 来源卡 |
+| 创意、品牌或交互需要视觉参照 | [`inspiration-board`](../../../skills/spark/inspiration-board/SKILL.md) | 参考拼贴板 |
+| 材料需要归档或跨工具关联 | [`knowledge-link`](../../../skills/spark/knowledge-link/SKILL.md) | 知识关联图 |
+
+## 交付与检查
+
+去重、按版本与人群聚类，列出处、频次分母、严重性、冲突与可用洞察。
+
+逐条回查结论是否能追溯至原始观察，明确矛盾和空白。少量访谈的出现次数不能外推为市场比例。
+
+交付时附上**证据矩阵**。按主题与来源交叉，合并同源转述，保留相反证据与分母。直接给出可见图形与简短文字说明。流程和结构用 SVG、Mermaid 或可读的图表。数值、文字与标签从证据绘制，标明单位、样本和未知。场景、外观和分镜在图片生成可用时生成并标注为概念示意。无图片能力时绘制线框或结构图，并列出尚未制作的素材。图形不得替代原始凭据或实测。
+
+用一句话说明结论、未验证项和停止原因。记录本轮实际用到的技能和未执行项。达到本次目标就停，禁止自动发信、同步、公开发布、下单、收款或部署，除非任务已明确授权相应动作。
+
+## 可选参考模板
+
+以下为原库方法示例，按需节选。示例数值、问题数量、推荐步骤与后续动作均非默认要求。以本任务、前述规则及真实样本为准。
 
 ### 第一步：确定研究主题
 
@@ -160,8 +196,8 @@ disable-model-invocation: true
 - ❌ 信息没有来源标注（回头看不知道哪来的）
 - ❌ 只有总结没有行动建议（研究不是为了研究，是为了决策）
 
-## 推荐下一步
+## 方法参考
 
-→ 将洞察结果连接到具体的创业阶段技能
-→ `assumption-testing`：如果研究产生了新假设
-→ `ideation-workshop`：如果研究揭示了新机会
+- [shawnpang · user-research-synthesis](https://github.com/shawnpang/startup-founder-skills/blob/4ad31b43eef3ae3755cc57ec7e435dab4699ab44/skills/user-research-synthesis/SKILL.md)
+- [shawnpang · feedback-synthesis](https://github.com/shawnpang/startup-founder-skills/blob/main/skills/feedback-synthesis/SKILL.md)
+- [Creator · CLAUDE.md](https://github.com/anthonysurfermx/creator-knowledge-engine/blob/1d80a5ccec0384becda952719bffb7263d375084/CLAUDE.md)
