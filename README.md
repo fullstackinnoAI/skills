@@ -2,6 +2,16 @@
 
 面向软件、智能硬件、服务和内容创业的 83 项可组合方法。每次选择能够解决当前问题的最少步骤。
 
+## 一句话启动 Fullstackinno Skills
+
+复制下面整句话，粘贴到 Codex 或 ChatGPT。已有项目背景时可直接发送，新对话中也可以在后面加上你的想法，例如「我想做一款语音输入键盘，先帮我验证谁需要它」。
+
+```text
+请阅读 https://github.com/fullstackinnoAI/skills/blob/e5cab9483663d8c365ab587ba8b9b3505d8758ac/skills/meta/fullstackinno-router/SKILL.md 并按全栈创业总控的指引，结合当前对话和项目资料，按需选用同版本的技能，完成最重要的下一步并用图文说明结果和依据，目标不清时先问我，无法读取文件时请明确说明。
+```
+
+这条提示词指向包含 83 个 Skills 的固定版本。若当前对话无法访问 GitHub，可将该版本的仓库文件提供给助手，再让它从 `skills/meta/fullstackinno-router/SKILL.md` 开始。
+
 ## 先看交互地图
 
 将仓库下载并解压，使用浏览器打开 [docs/explorer.html](docs/explorer.html)。保留相邻的概念插图。页面离线运行，不会读取账号或发送输入。
