@@ -7,10 +7,10 @@
 复制下面整句话，粘贴到 Codex 或 ChatGPT。已有项目背景时可直接发送，新对话中也可以在后面加上你的想法，例如「我想做一款语音输入键盘，先帮我验证谁需要它」。
 
 ```text
-请阅读 https://github.com/fullstackinnoAI/skills/blob/feat/skills-visual-router-83/skills/meta/fullstackinno-router/SKILL.md 并按全栈创业总控的指引，结合当前对话和项目资料，按需选用同版本的技能，完成最重要的下一步并用图文说明结果和依据，目标不清时先问我，无法读取文件时请明确说明。
+请阅读 https://github.com/fullstackinnoAI/skills/blob/cd3581241106675e4781e2c8e554b1eb7bc0e5fd/skills/meta/fullstackinno-router/SKILL.md 并按全栈创业总控的指引，结合当前对话和项目资料，按需选用同版本的技能，完成最重要的下一步并用图文说明结果和依据，目标不清时先问我，无法读取文件时请明确说明。
 ```
 
-这条提示词指向包含 84 个 Skills 的开发分支。若当前对话无法访问 GitHub，可将该版本的仓库文件提供给助手，再让它从 `skills/meta/fullstackinno-router/SKILL.md` 开始。
+这条提示词指向包含 84 个 Skills 的固定版本。若当前对话无法访问 GitHub，可将该版本的仓库文件提供给助手，再让它从 `skills/meta/fullstackinno-router/SKILL.md` 开始。
 
 ## 模拟用户调研与访谈
 
@@ -21,7 +21,7 @@
 下载并解压完整仓库，打开 [访谈工作台](skills/ideation/simulated-user-interviews/scripts/panel.html)。离线可导出多 Bot 任务书。配套本地服务可批量请求本机模型，或经本轮授权触发已配置的 Grok Bot Routine，后者需从会话导入回答。
 
 ```text
-请读取 https://github.com/fullstackinnoAI/skills/blob/feat/skills-visual-router-83/skills/ideation/simulated-user-interviews/SKILL.md 并启动模拟用户访谈，先问我想调研谁、想验证什么，再核对 5 条来自不同人的公开亲历记录，每席独立模拟并给出用户验证表和真人追问，缺样就说明，不用虚构回答充当真人证据。
+请读取 https://github.com/fullstackinnoAI/skills/blob/cd3581241106675e4781e2c8e554b1eb7bc0e5fd/skills/ideation/simulated-user-interviews/SKILL.md 并启动模拟用户访谈，先问我想调研谁、想验证什么，再核对 5 条来自不同人的公开亲历记录，每席独立模拟并给出用户验证表和真人追问，缺样就说明，不用虚构回答充当真人证据。
 ```
 
 ## 先看交互地图
