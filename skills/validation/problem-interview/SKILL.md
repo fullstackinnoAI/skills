@@ -1,16 +1,46 @@
 ---
 name: problem-interview
-description: 结构化问题访谈脚本，用最少的时间验证用户问题是否真实且足够痛点
-disable-model-invocation: true
+description: "真实问题验证访谈。当已有可以被推翻的痛点假设时使用。核查发生频率、现有替代、时间或金额成本和不匹配样本，给支持与反证。"
 ---
 
-# Problem Interview 🗣️
+# 真实问题验证访谈
 
-问题访谈。不同于 `empathy-interview` 的开放式探索，这是聚焦验证的访谈 —— 验证「这个问题是否值得解决」。
+精益创业 · 工具 · 收集+分析 · Think / Prove
 
----
+## 输入与适用范围
 
-## 执行流程
+取得待检验的问题假设、目标人群及筛选条件。没有真实访谈时仅输出非诱导提纲、样本计划和空白记录表。
+
+沿用项目已有材料和约束。任务边界清楚时直接完成，只询问会改变结果的缺项。记录来源、日期、适用人群和版本。分清事实、假设、已确认决策和未知，不把示例、估计或模拟当作真实数据。
+
+## 工作方法
+
+1. 招募最近遇到相关任务的人，也覆盖未感到困扰或放弃解决的人。先征得同意，再从上次发生的事件问起。
+2. 沿时间顺序追问触发、频率、现有办法、损失和已付出的时间或金钱，核对谁决定、谁付款、谁承担后果。
+3. 逐人记录支持证据、反例、替代解释和缺失信息，比较强痛点与偶发抱怨，说明下一次该向哪类人求证。
+
+## 有缺口才调用
+
+只选与本轮结果直接相关的项，已有合适材料就跳过。使用宿主提供的调用方式，或读取下列相对路径中的原文按其方法处理。缺少能力时列明未执行项。不要递归回调已处理同一问题的入口。跨板块仅委托所需片段，完成后交还主责。
+
+| 条件 | 技能 | 结果视图 |
+|---|---|---|
+| 用户对象已明确但缺试用者、门店或渠道商 | [`first-customer-discovery`](../../../skills/business/first-customer-discovery/SKILL.md) | 首客筛选图 |
+| 已有访谈、评论、市场材料或售后工单 | [`research-synthesis`](../../../skills/spark/research-synthesis/SKILL.md) | 证据矩阵 |
+
+## 交付与检查
+
+核查发生频率、现有替代、时间或金额成本和不匹配样本，给支持与反证。
+
+访谈应能复原具体行为和代价。不要先介绍方案、暗示标准答案，或把“将来可能买”当作已付费证据。
+
+单独需要说明过程时可绘制**行为证据链**。对照真实事件、频率、代价、现用方案及反例。
+
+用一句话说明结论、未验证项和停止原因。记录本轮实际用到的技能和未执行项。达到本次目标就停，禁止自动发信、同步、公开发布、下单、收款或部署，除非任务已明确授权相应动作。
+
+## 可选参考模板
+
+以下为原库方法示例，按需节选。示例数值、问题数量、推荐步骤与后续动作均非默认要求。以本任务、前述规则及真实样本为准。
 
 ### 第一步：定义验证目标
 
@@ -115,7 +145,8 @@ disable-model-invocation: true
 - ❌ 只访谈 2-3 个人就下结论
 - ❌ 修改问题来适应你想听到的答案
 
-## 推荐下一步
+## 方法参考
 
-→ `pivot-or-persevere`：根据访谈结果做决策
-→ `landing-page-mvp`：如果问题验证通过，开始验证价值主张
+- [phuryn · interview-script](https://github.com/phuryn/pm-skills/blob/main/pm-product-discovery/skills/interview-script/SKILL.md)
+- [ferdinandobons · startup-design](https://github.com/ferdinandobons/startup-skill/blob/a5f97c317b93caedbb49d28f20e9ec283b2ec087/startup-design/SKILL.md)
+- [Jakeschincariol · founder-consumer](https://github.com/Jakeschincariol/founder-skill/blob/fd9385b0cfe1b96bebce3898fbd506d73eff5a9d/skills/founder-consumer/SKILL.md)

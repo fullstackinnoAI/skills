@@ -1,0 +1,2684 @@
+{
+  "blocks": [
+    "全栈创业总控",
+    "设计思维",
+    "精益创业",
+    "产品思维",
+    "工程管理",
+    "创业经营",
+    "内容创业"
+  ],
+  "routers": [
+    1,
+    10,
+    20,
+    29,
+    39,
+    56,
+    70
+  ],
+  "flows": [
+    {
+      "key": "idea",
+      "title": "从一个点子开始",
+      "owner": 11,
+      "calls": [
+        [
+          15,
+          "缺真实经历，先准备中立访谈"
+        ],
+        [
+          14,
+          "已有真实行为，提炼画像"
+        ],
+        [
+          17,
+          "定位使用过程中的断点"
+        ],
+        [
+          18,
+          "把障碍改写成开放问题"
+        ],
+        [
+          19,
+          "发散并比较解法"
+        ],
+        [
+          12,
+          "单独确认市场规模"
+        ],
+        [
+          13,
+          "核对现有替代方案"
+        ]
+      ],
+      "on": [
+        14,
+        17,
+        18
+      ],
+      "stop": "有画像可跳过归纳。缺访谈材料时先取得真实经历，停止推测。"
+    },
+    {
+      "key": "risk",
+      "title": "选择最低成本的验证",
+      "owner": 21,
+      "calls": [
+        [
+          22,
+          "问题是否真实"
+        ],
+        [
+          23,
+          "是否愿意预约"
+        ],
+        [
+          24,
+          "是否愿意购买人工服务"
+        ],
+        [
+          25,
+          "能否完成软件任务"
+        ],
+        [
+          26,
+          "佩戴和握持是否合适"
+        ]
+      ],
+      "on": [
+        23
+      ],
+      "stop": "同轮只选一个风险。没有真实行为记录时，交付实验计划并等待观察。"
+    },
+    {
+      "key": "landing",
+      "title": "设计一张落地页",
+      "owner": 23,
+      "calls": [
+        [
+          31,
+          "主张不清"
+        ],
+        [
+          38,
+          "缺视觉规范"
+        ],
+        [
+          78,
+          "需要首屏标题与视觉"
+        ],
+        [
+          28,
+          "已拿到真实数据"
+        ]
+      ],
+      "on": [
+        31,
+        38
+      ],
+      "stop": "有现成品牌就复用。交付原型和事件定义，未经授权不发布。"
+    },
+    {
+      "key": "app",
+      "title": "验证 App 的首次使用",
+      "owner": 25,
+      "calls": [
+        [
+          33,
+          "尚未切出最小流程"
+        ],
+        [
+          38,
+          "缺组件状态"
+        ],
+        [
+          40,
+          "需要可运行的实现"
+        ],
+        [
+          45,
+          "已有实现，核查关键路径"
+        ],
+        [
+          28,
+          "已有真实试用数据"
+        ]
+      ],
+      "on": [
+        33,
+        38,
+        40,
+        45
+      ],
+      "stop": "工程复测与用户激活分别报告。只有设计稿时不宣称已经可用。"
+    },
+    {
+      "key": "hardware",
+      "title": "电子吧唧的换图验证",
+      "owner": 50,
+      "calls": [
+        [
+          36,
+          "还没有可测的按键需求"
+        ],
+        [
+          51,
+          "按键或外壳改动"
+        ],
+        [
+          52,
+          "更换电路或器件"
+        ],
+        [
+          53,
+          "验证按键与屏幕事件"
+        ],
+        [
+          54,
+          "品类或首发地区改变"
+        ],
+        [
+          55,
+          "准备进入试产"
+        ]
+      ],
+      "on": [
+        36,
+        53
+      ],
+      "stop": "版本、输入日志或屏幕记录不齐，结论为未实测。验证一次按压切换一次与用户是否理解分开。"
+    },
+    {
+      "key": "offer",
+      "title": "把代制服务做成产品",
+      "owner": 37,
+      "calls": [
+        [
+          3,
+          "客户边界尚未明确"
+        ],
+        [
+          31,
+          "需澄清客户收益"
+        ],
+        [
+          63,
+          "核算交付产能"
+        ],
+        [
+          60,
+          "验证报价"
+        ],
+        [
+          24,
+          "需要人工试单"
+        ],
+        [
+          49,
+          "已确认范围，转交验收"
+        ]
+      ],
+      "on": [
+        63,
+        60
+      ],
+      "stop": "只定义范围时可全部取消。变更先重算工时和费用，确认后再改变基线。"
+    },
+    {
+      "key": "economics",
+      "title": "核算首批备货",
+      "owner": 59,
+      "calls": [
+        [
+          60,
+          "需要估算可接受价格"
+        ],
+        [
+          61,
+          "缺供应商正式报价"
+        ],
+        [
+          62,
+          "付款早于回款"
+        ]
+      ],
+      "on": [
+        61,
+        62
+      ],
+      "stop": "缺成本时保留未知。单件贡献、回收销量与周转缺口分别计算。"
+    },
+    {
+      "key": "pitch",
+      "title": "准备商业路演",
+      "owner": 65,
+      "calls": [
+        [
+          66,
+          "筛选投资人"
+        ],
+        [
+          62,
+          "需说明资金用途与缺口"
+        ],
+        [
+          76,
+          "需要故事结构"
+        ],
+        [
+          77,
+          "重写开场"
+        ],
+        [
+          78,
+          "调整页面标题和包装"
+        ],
+        [
+          80,
+          "加入真实项目证据"
+        ],
+        [
+          79,
+          "核查对外表述"
+        ]
+      ],
+      "on": [
+        76,
+        77,
+        78,
+        79
+      ],
+      "stop": "表达交回经营板块，数字和融资用途由项目负责人核实。"
+    },
+    {
+      "key": "maker",
+      "title": "策划系列内容",
+      "owner": 71,
+      "calls": [
+        [
+          72,
+          "缺受众线索"
+        ],
+        [
+          4,
+          "合并同源材料"
+        ],
+        [
+          73,
+          "需要明确栏目定位"
+        ],
+        [
+          74,
+          "需要筛选选题"
+        ],
+        [
+          75,
+          "直接制作一期"
+        ]
+      ],
+      "on": [
+        72,
+        74,
+        75
+      ],
+      "stop": "产出策划或一期稿件，发布与平台表现另行核实。"
+    },
+    {
+      "key": "content",
+      "title": "通过内容接单",
+      "owner": 83,
+      "calls": [
+        [
+          72,
+          "核对受众问题"
+        ],
+        [
+          37,
+          "把代制或咨询定义成服务包"
+        ],
+        [
+          63,
+          "估算产能"
+        ],
+        [
+          60,
+          "研究报价"
+        ],
+        [
+          23,
+          "测试预约"
+        ],
+        [
+          24,
+          "尝试人工交付"
+        ],
+        [
+          59,
+          "核对单单贡献"
+        ]
+      ],
+      "on": [
+        37,
+        63,
+        24
+      ],
+      "stop": "观看量不能直接等同于付费。收到实际数据后再判断是否扩张。"
+    },
+    {
+      "key": "repair",
+      "title": "修复一个缺陷",
+      "owner": 40,
+      "calls": [
+        [
+          41,
+          "跨模块影响"
+        ],
+        [
+          43,
+          "需要多人并行"
+        ],
+        [
+          45,
+          "修复前后复测"
+        ]
+      ],
+      "on": [
+        45
+      ],
+      "stop": "沿原入口复测。未复现就保留调查状态，未通过则返回构建。"
+    },
+    {
+      "key": "ship",
+      "title": "安排产品首发",
+      "owner": 64,
+      "calls": [
+        [
+          58,
+          "需要试用伙伴"
+        ],
+        [
+          32,
+          "重审人群与定位"
+        ],
+        [
+          71,
+          "策划传播主题"
+        ],
+        [
+          75,
+          "制作首发材料"
+        ],
+        [
+          48,
+          "核对发布前提"
+        ],
+        [
+          81,
+          "确定平台与排期"
+        ]
+      ],
+      "on": [
+        48,
+        81
+      ],
+      "stop": "交付首发计划，发布、发信、采购和付款分别需要相应授权。"
+    },
+    {
+      "key": "decide",
+      "title": "根据实验结果决策",
+      "owner": 27,
+      "calls": [
+        [
+          28,
+          "对齐基线、分母与实际结果"
+        ],
+        [
+          2,
+          "记录已确认决定"
+        ],
+        [
+          11,
+          "原需求被推翻，回到机会研究"
+        ],
+        [
+          33,
+          "需求仍在，缩减范围"
+        ]
+      ],
+      "on": [
+        28
+      ],
+      "stop": "样本不足或归因冲突时选择补证。只把确认过的结论作为决策。"
+    }
+  ],
+  "skills": [
+    {
+      "idx": 1,
+      "sec": 0,
+      "id": "fullstackinno-router",
+      "cn": "全栈创业总控",
+      "role": "总控",
+      "kind": "调度",
+      "phases": [
+        "Think",
+        "Build",
+        "Prove",
+        "Ship",
+        "Continue"
+      ],
+      "change": "优化",
+      "trigger": "不知道下一步、跨部门冲突或多项目排序",
+      "path": "skills/meta/fullstackinno-router/SKILL.md",
+      "options": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        20,
+        29,
+        39,
+        56,
+        70,
+        57
+      ],
+      "visual": [
+        "总控路径图",
+        "标出原始任务、当前缺口、唯一主责、可选委托与停止点"
+      ],
+      "result": "判断最早缺证的决定，指定主责 Router，返回依据和下一步"
+    },
+    {
+      "idx": 2,
+      "sec": 0,
+      "id": "project-context",
+      "cn": "项目档案与证据记录",
+      "role": "共享",
+      "kind": "收集+产出",
+      "phases": [
+        "Think",
+        "Build",
+        "Prove",
+        "Ship",
+        "Continue"
+      ],
+      "change": "新增",
+      "trigger": "新项目、恢复会话、数据或版本发生变化",
+      "path": "skills/meta/project-context/SKILL.md",
+      "options": [
+        4
+      ],
+      "visual": [
+        "项目证据图",
+        "以产品版本为列，标出处、假设、已确认决策、未知与变更影响"
+      ],
+      "result": "汇集项目、产品版本、渠道、来源、假设、决策、未知及受影响项，交各 Router"
+    },
+    {
+      "idx": 3,
+      "sec": 0,
+      "id": "decision-interview",
+      "cn": "创始人决策访谈",
+      "role": "共享",
+      "kind": "收集+分析",
+      "phases": [
+        "Think",
+        "Build",
+        "Prove",
+        "Continue"
+      ],
+      "change": "新增",
+      "trigger": "偏好、目标、预算取舍会改变方案",
+      "path": "skills/meta/decision-interview/SKILL.md",
+      "options": [
+        2
+      ],
+      "visual": [
+        "决策依赖图",
+        "同轮并列独立问题，划掉因上游回答失效的分支"
+      ],
+      "result": "先查已有事实，只问已具备前提的独立问题。给理由、选项和反例，回传确认与分歧"
+    },
+    {
+      "idx": 4,
+      "sec": 0,
+      "id": "research-synthesis",
+      "cn": "资料综合与反馈归纳",
+      "role": "主责",
+      "kind": "分析+产出",
+      "phases": [
+        "Think",
+        "Build",
+        "Prove",
+        "Ship",
+        "Continue"
+      ],
+      "change": "优化",
+      "trigger": "已有访谈、评论、市场材料或售后工单",
+      "path": "skills/spark/research-synthesis/SKILL.md",
+      "options": [
+        5,
+        6,
+        7,
+        8
+      ],
+      "visual": [
+        "证据矩阵",
+        "按主题与来源交叉，合并同源转述，保留相反证据与分母"
+      ],
+      "result": "去重、按版本与人群聚类，列出处、频次分母、严重性、冲突与可用洞察"
+    },
+    {
+      "idx": 5,
+      "sec": 0,
+      "id": "information-capture",
+      "cn": "碎片信息捕获",
+      "role": "工具",
+      "kind": "收集",
+      "phases": [
+        "Think",
+        "Build",
+        "Prove",
+        "Ship",
+        "Continue"
+      ],
+      "change": "复用",
+      "trigger": "出现零散想法、口述或现场观察",
+      "path": "skills/spark/information-capture/SKILL.md",
+      "options": [
+        4
+      ],
+      "visual": [
+        "线索卡",
+        "记录时间、原始描述、来源与未解疑问"
+      ],
+      "result": "形成带时间和来源的素材卡，交资料综合"
+    },
+    {
+      "idx": 6,
+      "sec": 0,
+      "id": "web-clipper",
+      "cn": "网页剪藏",
+      "role": "工具",
+      "kind": "收集",
+      "phases": [
+        "Think",
+        "Build",
+        "Prove",
+        "Ship",
+        "Continue"
+      ],
+      "change": "复用",
+      "trigger": "已有具体页面需要留证",
+      "path": "skills/spark/web-clipper/SKILL.md",
+      "options": [
+        4
+      ],
+      "visual": [
+        "来源卡",
+        "显示页面、发布日期、摘录位置与复核日期"
+      ],
+      "result": "保留原始链接、发布日期、核查日期和摘录位置"
+    },
+    {
+      "idx": 7,
+      "sec": 0,
+      "id": "inspiration-board",
+      "cn": "设计灵感板",
+      "role": "工具",
+      "kind": "收集+产出",
+      "phases": [
+        "Think",
+        "Build",
+        "Ship"
+      ],
+      "change": "复用",
+      "trigger": "创意、品牌或交互需要视觉参照",
+      "path": "skills/spark/inspiration-board/SKILL.md",
+      "options": [
+        5,
+        6
+      ],
+      "visual": [
+        "参考拼贴板",
+        "按风格和用途分组，标允许复用范围，缺素材用概念图示意"
+      ],
+      "result": "分类整理参考与可取之处，交创意工作坊或设计规范"
+    },
+    {
+      "idx": 8,
+      "sec": 0,
+      "id": "knowledge-link",
+      "cn": "知识库连接",
+      "role": "工具",
+      "kind": "产出",
+      "phases": [
+        "Think",
+        "Build",
+        "Prove",
+        "Ship",
+        "Continue"
+      ],
+      "change": "复用",
+      "trigger": "材料需要归档或跨工具关联",
+      "path": "skills/spark/knowledge-link/SKILL.md",
+      "options": [
+        2
+      ],
+      "visual": [
+        "知识关联图",
+        "连接项目、原文和摘要，区分拟同步与已同步"
+      ],
+      "result": "给出索引、映射与同步计划，记录授权后的实际结果"
+    },
+    {
+      "idx": 9,
+      "sec": 0,
+      "id": "writing-great-skills",
+      "cn": "技能编写与评估",
+      "role": "主责",
+      "kind": "产出",
+      "phases": [
+        "Build",
+        "Prove",
+        "Continue"
+      ],
+      "change": "优化",
+      "trigger": "新任务多次出现或两个入口反复冲突",
+      "path": "skills/meta/writing-great-skills/SKILL.md",
+      "options": [
+        45
+      ],
+      "visual": [
+        "技能调用图",
+        "以正例、反例和终止条件检查新旧入口是否重叠"
+      ],
+      "result": "先查重，再描述触发、排除条件、依赖、输出和反例"
+    },
+    {
+      "idx": 10,
+      "sec": 1,
+      "id": "design-thinking-router",
+      "cn": "设计思维 Router",
+      "role": "分控",
+      "kind": "调度",
+      "phases": [
+        "Think",
+        "Prove",
+        "Continue"
+      ],
+      "change": "新增",
+      "trigger": "想法、市场、用户或竞品问题",
+      "path": "skills/ideation/design-thinking-router/SKILL.md",
+      "options": [
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "visual": [
+        "研究分流图",
+        "按创意、人群、市场和问题的缺口选择下一项"
+      ],
+      "result": "开放式探索交 Ideation，明确任务直接交下方主责项"
+    },
+    {
+      "idx": 11,
+      "sec": 1,
+      "id": "ideation",
+      "cn": "想法阶段枢纽",
+      "role": "主责",
+      "kind": "调度+产出",
+      "phases": [
+        "Think",
+        "Prove",
+        "Continue"
+      ],
+      "change": "新增",
+      "trigger": "只有点子、多条路径或方向不清",
+      "path": "skills/ideation/ideation/SKILL.md",
+      "options": [
+        3,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        30,
+        21
+      ],
+      "visual": [
+        "机会分支图",
+        "把场景、阻力、候选解法与最低成本实验连线，可配用户情境图"
+      ],
+      "result": "按人群、问题、替代方式和可行边界选择研究，汇总机会简报"
+    },
+    {
+      "idx": 12,
+      "sec": 1,
+      "id": "market-research",
+      "cn": "市场调研与规模估算",
+      "role": "主责",
+      "kind": "收集+分析+产出",
+      "phases": [
+        "Think",
+        "Prove",
+        "Continue"
+      ],
+      "change": "新增",
+      "trigger": "要判断品类容量、市场增速或首发地区",
+      "path": "skills/ideation/market-research/SKILL.md",
+      "options": [
+        6,
+        13,
+        4
+      ],
+      "visual": [
+        "市场规模图",
+        "TAM、SAM、SOM 分层注明地区、年份、价格和推算起点，区间用上下界"
+      ],
+      "result": "对照自上而下与自下而上的 TAM，限定 SAM、可达 SOM。反推目标所需客户量，与渠道可达量比较。注明地区、时间和来源。"
+    },
+    {
+      "idx": 13,
+      "sec": 1,
+      "id": "competitive-analysis",
+      "cn": "竞品和替代方案分析",
+      "role": "工具",
+      "kind": "收集+分析+产出",
+      "phases": [
+        "Think",
+        "Prove",
+        "Ship",
+        "Continue"
+      ],
+      "change": "优化",
+      "trigger": "想比较价格、功能或换购理由",
+      "path": "skills/product/competitive-analysis/SKILL.md",
+      "options": [
+        6,
+        16
+      ],
+      "visual": [
+        "替代方案矩阵",
+        "按用户任务对比价格、切换代价、优势及证据，保留不购买"
+      ],
+      "result": "对标直接竞品、间接方案、手动做法与保持现状，交差异矩阵和反例"
+    },
+    {
+      "idx": 14,
+      "sec": 1,
+      "id": "user-persona",
+      "cn": "用户画像制定",
+      "role": "主责",
+      "kind": "分析+产出",
+      "phases": [
+        "Think",
+        "Prove",
+        "Continue"
+      ],
+      "change": "优化",
+      "trigger": "需要知道谁在什么场景遇到问题",
+      "path": "skills/ideation/user-persona/SKILL.md",
+      "options": [
+        15,
+        16,
+        4,
+        17,
+        22,
+        58
+      ],
+      "visual": [
+        "行为画像卡",
+        "以触发、行动、替代方案、成本、反例分区，可配匿名情境插画"
+      ],
+      "result": "从原始行为记录归纳触发事件、替代方式、代价与反例，分开使用者、购买者和送礼人"
+    },
+    {
+      "idx": 15,
+      "sec": 1,
+      "id": "empathy-interview",
+      "cn": "探索性用户访谈",
+      "role": "工具",
+      "kind": "收集+产出",
+      "phases": [
+        "Think",
+        "Prove",
+        "Continue"
+      ],
+      "change": "优化",
+      "trigger": "还不知道用户的实际处境",
+      "path": "skills/ideation/empathy-interview/SKILL.md",
+      "options": [
+        58,
+        4
+      ],
+      "visual": [
+        "访谈时间轴",
+        "从最近一次触发到应对与结果，区分原话与研究者解释"
+      ],
+      "result": "准备中立提纲，追问最近一次经历、补救和付出的成本，整理经授权的原话"
+    },
+    {
+      "idx": 16,
+      "sec": 1,
+      "id": "review-mining",
+      "cn": "竞品评价挖掘",
+      "role": "工具",
+      "kind": "收集+分析",
+      "phases": [
+        "Think",
+        "Prove",
+        "Continue"
+      ],
+      "change": "新增",
+      "trigger": "有公开评论或导出评价，需要确定要追问的痛点",
+      "path": "skills/ideation/review-mining/SKILL.md",
+      "options": [
+        4
+      ],
+      "visual": [
+        "评论分布图",
+        "分 SKU、版本、渠道，展示主题样本数、分母和相反案例"
+      ],
+      "result": "按 SKU、版本、日期与渠道采集正反例，输出问题频次、严重性和换购线索"
+    },
+    {
+      "idx": 17,
+      "sec": 1,
+      "id": "customer-journey-map",
+      "cn": "用户体验地图绘制",
+      "role": "交付",
+      "kind": "分析+产出",
+      "phases": [
+        "Think",
+        "Build",
+        "Prove",
+        "Continue"
+      ],
+      "change": "优化",
+      "trigger": "已有特定人群和任务，需要定位体验断点",
+      "path": "skills/ideation/customer-journey-map/SKILL.md",
+      "options": [
+        15,
+        14
+      ],
+      "visual": [
+        "体验地图",
+        "列为接触、比较、购买、上手、使用、售后，逐行标行为、情绪、证据、机会，缺测留空"
+      ],
+      "result": "沿触发、比较、购买、上手、日常、售后绘制行为、触点、情绪、障碍、证据与机会"
+    },
+    {
+      "idx": 18,
+      "sec": 1,
+      "id": "problem-statement",
+      "cn": "问题定义与 How Might We",
+      "role": "主责",
+      "kind": "分析+产出",
+      "phases": [
+        "Think",
+        "Prove",
+        "Continue"
+      ],
+      "change": "优化",
+      "trigger": "零散抱怨、需求混杂或问题被预设方案绑住",
+      "path": "skills/ideation/problem-statement/SKILL.md",
+      "options": [
+        4,
+        19,
+        7
+      ],
+      "visual": [
+        "问题树与 HMW",
+        "由证据走向原因与开放式问题，区分已有证据和待核对原因"
+      ],
+      "result": "从根因和代价整理问题，沿用第五步 HMW，把痛点改写成能接受多种解法的机会问题"
+    },
+    {
+      "idx": 19,
+      "sec": 1,
+      "id": "ideation-workshop",
+      "cn": "创意发散与方案筛选",
+      "role": "交付",
+      "kind": "分析+产出",
+      "phases": [
+        "Think",
+        "Build",
+        "Prove"
+      ],
+      "change": "优化",
+      "trigger": "已经有问题，希望比较几种解法",
+      "path": "skills/ideation/ideation-workshop/SKILL.md",
+      "options": [
+        7,
+        21
+      ],
+      "visual": [
+        "方案对照板",
+        "为各方案生成同视角概念草图，比较用户价值、成本和最大风险"
+      ],
+      "result": "以 HMW 为输入，独立产生不同路径，按价值、风险和最低验证成本筛选，留下选择理由"
+    },
+    {
+      "idx": 20,
+      "sec": 2,
+      "id": "lean-startup-router",
+      "cn": "精益创业 Router",
+      "role": "分控",
+      "kind": "调度",
+      "phases": [
+        "Think",
+        "Build",
+        "Prove",
+        "Ship",
+        "Continue"
+      ],
+      "change": "新增",
+      "trigger": "需要判断一个假设是否值得继续",
+      "path": "skills/validation/lean-startup-router/SKILL.md",
+      "options": [
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28
+      ],
+      "visual": [
+        "实验选择树",
+        "按首要风险选择问题访谈、页面、人工服务、App 或实物"
+      ],
+      "result": "缺优先级交假设测试，实验已定则直达对应方法，已有结果直接交复盘"
+    },
+    {
+      "idx": 21,
+      "sec": 2,
+      "id": "assumption-testing",
+      "cn": "假设识别与实验设计",
+      "role": "主责",
+      "kind": "分析+产出",
+      "phases": [
+        "Think",
+        "Prove",
+        "Continue"
+      ],
+      "change": "优化",
+      "trigger": "商业画布、方向或版本有重要未知项",
+      "path": "skills/validation/assumption-testing/SKILL.md",
+      "options": [
+        30,
+        22,
+        23,
+        24,
+        25,
+        26
+      ],
+      "visual": [
+        "风险矩阵",
+        "按影响与不确定性定位，突出首验假设、行为指标和反证"
+      ],
+      "result": "按影响和不确定性排序，记录目标人群、预期行为、分母、时窗、阈值依据、护栏及失败条件"
+    },
+    {
+      "idx": 22,
+      "sec": 2,
+      "id": "problem-interview",
+      "cn": "真实问题验证访谈",
+      "role": "工具",
+      "kind": "收集+分析",
+      "phases": [
+        "Think",
+        "Prove"
+      ],
+      "change": "优化",
+      "trigger": "已有可以被推翻的痛点假设",
+      "path": "skills/validation/problem-interview/SKILL.md",
+      "options": [
+        58,
+        4
+      ],
+      "visual": [
+        "行为证据链",
+        "对照真实事件、频率、代价、现用方案及反例"
+      ],
+      "result": "核查发生频率、现有替代、时间或金额成本和不匹配样本，给支持与反证"
+    },
+    {
+      "idx": 23,
+      "sec": 2,
+      "id": "landing-page-mvp",
+      "cn": "Landing Page MVP",
+      "role": "交付",
+      "kind": "产出+收集",
+      "phases": [
+        "Think",
+        "Build",
+        "Prove",
+        "Ship"
+      ],
+      "change": "优化",
+      "trigger": "测试定位、报价或真实行动意愿",
+      "path": "skills/validation/landing-page-mvp/SKILL.md",
+      "options": [
+        31,
+        38,
+        78,
+        28
+      ],
+      "visual": [
+        "首屏线框和转化漏斗",
+        "用绘图排主张、证据、CTA 和状态，可用生成图演示场景，每层注明事件与分母"
+      ],
+      "result": "读取价值主张和轻量设计规范，交页面文案、原型、CTA、事件表和结果记录"
+    },
+    {
+      "idx": 24,
+      "sec": 2,
+      "id": "concierge-mvp",
+      "cn": "人工服务 MVP",
+      "role": "交付",
+      "kind": "产出+收集",
+      "phases": [
+        "Think",
+        "Build",
+        "Prove"
+      ],
+      "change": "复用",
+      "trigger": "人工可以先兑现服务价值",
+      "path": "skills/validation/concierge-mvp/SKILL.md",
+      "options": [
+        37,
+        63,
+        28
+      ],
+      "visual": [
+        "人工服务蓝图",
+        "对齐客户动作、前台互动、后台工时和验收凭证"
+      ],
+      "result": "交服务脚本、人工操作、耗时与复用意愿记录，再决定是否自动化"
+    },
+    {
+      "idx": 25,
+      "sec": 2,
+      "id": "app-mvp",
+      "cn": "App MVP 与交互验证",
+      "role": "交付",
+      "kind": "产出+收集",
+      "phases": [
+        "Think",
+        "Build",
+        "Prove"
+      ],
+      "change": "新增",
+      "trigger": "要确认用户能否独立完成并重复关键任务",
+      "path": "skills/validation/app-mvp/SKILL.md",
+      "options": [
+        33,
+        38,
+        40,
+        45,
+        28
+      ],
+      "visual": [
+        "交互原型与状态图",
+        "绘出入口、核心操作、成功、失败与恢复，可生成一致风格的界面概念图"
+      ],
+      "result": "读取最小范围与设计规范，交单条可试用路径、异常态和激活、完成、回访记录"
+    },
+    {
+      "idx": 26,
+      "sec": 2,
+      "id": "hardware-prototype",
+      "cn": "外观或功能样机验证",
+      "role": "交付",
+      "kind": "产出+收集",
+      "phases": [
+        "Think",
+        "Build",
+        "Prove"
+      ],
+      "change": "新增",
+      "trigger": "佩戴、握持、功耗等风险必须借助实物观察",
+      "path": "skills/validation/hardware-prototype/SKILL.md",
+      "options": [
+        36,
+        50,
+        45,
+        28
+      ],
+      "visual": [
+        "样机使用分镜",
+        "生成佩戴或握持情境图，另绘测量点与测试路径，标出待实测的部位"
+      ],
+      "result": "按风险选尺寸模型、开发板或功能样机，交测试方案、版本、样本数、活动记录与结果"
+    },
+    {
+      "idx": 27,
+      "sec": 2,
+      "id": "pivot-or-persevere",
+      "cn": "继续、转向、补证或停止",
+      "role": "主责",
+      "kind": "分析+产出",
+      "phases": [
+        "Think",
+        "Prove",
+        "Continue"
+      ],
+      "change": "优化",
+      "trigger": "实验结束、成本越界或出现有力反证",
+      "path": "skills/validation/pivot-or-persevere/SKILL.md",
+      "options": [
+        28,
+        2,
+        11,
+        33
+      ],
+      "visual": [
+        "决策树",
+        "按支持、反证、资料不足、成本越界分别画出下一步"
+      ],
+      "result": "对照预设标准，列结果、偏差、可逆下一步与待确认决策"
+    },
+    {
+      "idx": 28,
+      "sec": 2,
+      "id": "build-measure-learn",
+      "cn": "构建、测量与学习记录",
+      "role": "工具",
+      "kind": "分析+产出",
+      "phases": [
+        "Think",
+        "Build",
+        "Prove",
+        "Ship",
+        "Continue"
+      ],
+      "change": "优化",
+      "trigger": "一次试验、迭代或增长实验产生数据",
+      "path": "skills/growth/build-measure-learn/SKILL.md",
+      "options": [
+        27
+      ],
+      "visual": [
+        "学习闭环图",
+        "连接版本、假设、动作、结果与下一轮变更，未完成实验保留空位"
+      ],
+      "result": "对照版本、样本与基线，记录观察、解释、反例和下一条待验证假设"
+    },
+    {
+      "idx": 29,
+      "sec": 3,
+      "id": "product-router",
+      "cn": "产品思维 Router",
+      "role": "分控",
+      "kind": "调度",
+      "phases": [
+        "Think",
+        "Build",
+        "Prove",
+        "Continue"
+      ],
+      "change": "新增",
+      "trigger": "希望从机会走到范围、交互或规格",
+      "path": "skills/product/product-router/SKILL.md",
+      "options": [
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38
+      ],
+      "visual": [
+        "产品形态图",
+        "将需求映射到软件、硬件或服务，必要时允许组合交付"
+      ],
+      "result": "按缺口选择画布、定位、首版切片、设计规范或 PRD，已有明确范围可跳过画布"
+    },
+    {
+      "idx": 30,
+      "sec": 3,
+      "id": "lean-canvas",
+      "cn": "精益画布与商业定义",
+      "role": "主责",
+      "kind": "分析+产出",
+      "phases": [
+        "Think",
+        "Prove",
+        "Continue"
+      ],
+      "change": "优化",
+      "trigger": "需要检视用户、渠道、收入和成本是否自洽",
+      "path": "skills/product/lean-canvas/SKILL.md",
+      "options": [
+        31,
+        13,
+        32,
+        59,
+        21
+      ],
+      "visual": [
+        "九格 Lean Canvas",
+        "按标准九格绘制，逐格标证据状态和最需验证的一项"
+      ],
+      "result": "从问题和人群填写九格，标注来源、风险和反证，未确认可留空"
+    },
+    {
+      "idx": 31,
+      "sec": 3,
+      "id": "value-proposition",
+      "cn": "价值主张",
+      "role": "工具",
+      "kind": "分析+产出",
+      "phases": [
+        "Think",
+        "Prove",
+        "Continue"
+      ],
+      "change": "优化",
+      "trigger": "某个人群为什么需要这个产品仍不明确",
+      "path": "skills/product/value-proposition/SKILL.md",
+      "options": [
+        14
+      ],
+      "visual": [
+        "价值主张画布",
+        "用户任务、问题、收益与功能、解决机制、衡量方法一一对应"
+      ],
+      "result": "用用户任务、痛点和收益生成价值主张。可按需量化省时、降本、挽回收入或降风险，列基线、公式与验证方法。"
+    },
+    {
+      "idx": 32,
+      "sec": 3,
+      "id": "product-positioning",
+      "cn": "产品定位",
+      "role": "交付",
+      "kind": "分析+产出",
+      "phases": [
+        "Think",
+        "Prove",
+        "Ship",
+        "Continue"
+      ],
+      "change": "新增",
+      "trigger": "换人群、品类、定价层或市场",
+      "path": "skills/product/product-positioning/SKILL.md",
+      "options": [
+        13,
+        31
+      ],
+      "visual": [
+        "定位对比图",
+        "用有依据的两个维度比较替代方案，缺可比数据时改用特征矩阵"
+      ],
+      "result": "合并价值、竞品、替代方案与可信优势，交人群、场景、参照品类、差异、证据和定位句"
+    },
+    {
+      "idx": 33,
+      "sec": 3,
+      "id": "mvp-scope",
+      "cn": "MVP 功能取舍",
+      "role": "主责",
+      "kind": "分析+产出",
+      "phases": [
+        "Think",
+        "Build",
+        "Prove",
+        "Continue"
+      ],
+      "change": "优化",
+      "trigger": "功能很多或尚未界定首轮投入",
+      "path": "skills/build/mvp-scope/SKILL.md",
+      "options": [
+        34,
+        21,
+        35,
+        36,
+        37
+      ],
+      "visual": [
+        "首版范围图",
+        "分为首版、人工代替、暂缓和排除，标出各项要验证的风险"
+      ],
+      "result": "围绕一个实验目标，列保留、暂缓、人工替代、必要约束与允许扩展的证据"
+    },
+    {
+      "idx": 34,
+      "sec": 3,
+      "id": "user-story-mapping",
+      "cn": "用户故事地图",
+      "role": "工具",
+      "kind": "分析+产出",
+      "phases": [
+        "Think",
+        "Build"
+      ],
+      "change": "复用",
+      "trigger": "需要将任务切成可交付版本",
+      "path": "skills/product/user-story-mapping/SKILL.md",
+      "options": [
+        17
+      ],
+      "visual": [
+        "用户故事地图",
+        "横向展开用户活动，纵向列步骤与版本切片，首版保留可完成的路径"
+      ],
+      "result": "从用户目标到关键任务和子步骤，交端到端切片和版本边界"
+    },
+    {
+      "idx": 35,
+      "sec": 3,
+      "id": "product-requirements",
+      "cn": "PRD 撰写",
+      "role": "交付",
+      "kind": "产出",
+      "phases": [
+        "Think",
+        "Build",
+        "Prove",
+        "Continue"
+      ],
+      "change": "新增",
+      "trigger": "范围已选，需要交设计、开发或测试",
+      "path": "skills/product/product-requirements/SKILL.md",
+      "options": [
+        34,
+        38
+      ],
+      "visual": [
+        "产品流程与验收表",
+        "绘出正常与异常路径、状态迁移、需求编号和验收条件"
+      ],
+      "result": "汇集需求编号、用户证据、流程、异常、非目标、验收条件与测量口径，交 PRD"
+    },
+    {
+      "idx": 36,
+      "sec": 3,
+      "id": "hardware-requirements",
+      "cn": "硬件产品与系统需求",
+      "role": "交付",
+      "kind": "分析+产出",
+      "phases": [
+        "Think",
+        "Build",
+        "Prove",
+        "Continue"
+      ],
+      "change": "新增",
+      "trigger": "产品承诺依赖实物、尺寸、接口、续航或特定成本",
+      "path": "skills/product/hardware-requirements/SKILL.md",
+      "options": [
+        59,
+        50
+      ],
+      "visual": [
+        "系统框图",
+        "画出接口、供电、器件约束和验收点，概念外观与尺寸基准分开"
+      ],
+      "result": "把体验拆成条件、目标、容差、批量、整机成本上限、验证方法与责任人，交工程评审"
+    },
+    {
+      "idx": 37,
+      "sec": 3,
+      "id": "service-product-definition",
+      "cn": "服务产品定义",
+      "role": "主责",
+      "kind": "分析+产出",
+      "phases": [
+        "Think",
+        "Build",
+        "Ship",
+        "Continue"
+      ],
+      "change": "新增",
+      "trigger": "咨询、培训、内容代制、设计外包、研发服务或长期顾问需要定义可销售的范围",
+      "path": "skills/product/service-product-definition/SKILL.md",
+      "options": [
+        3,
+        31,
+        63,
+        60,
+        24,
+        49
+      ],
+      "visual": [
+        "服务范围与验收图",
+        "按成果数量、格式、修改轮次、排除项、验收人、结束事件绘制，另列变更路径"
+      ],
+      "result": "交服务范围单。列成果名称、数量、格式，修改轮次及每轮边界，报价排除项，验收人、标准、材料与结束事件。补周期、客户输入与变更机制。"
+    },
+    {
+      "idx": 38,
+      "sec": 3,
+      "id": "design-system",
+      "cn": "生成与维护 DESIGN.md",
+      "role": "主责",
+      "kind": "分析+产出",
+      "phases": [
+        "Think",
+        "Build",
+        "Ship",
+        "Continue"
+      ],
+      "change": "新增",
+      "trigger": "需要一致的视觉、交互或界面交接",
+      "path": "skills/product/design-system/SKILL.md",
+      "options": [
+        7,
+        35
+      ],
+      "visual": [
+        "设计规范样张",
+        "绘制色板、字阶、间距、控件与异常态，必要时出生成式风格探索图，最终值与 DESIGN.md 对齐"
+      ],
+      "result": "用设计依据与颜色、字体、间距等令牌给出规范。落地页补 CTA，App 补组件和异常态，设备补分辨率与输入方式"
+    },
+    {
+      "idx": 39,
+      "sec": 4,
+      "id": "engineering-router",
+      "cn": "工程管理 Router",
+      "role": "分控",
+      "kind": "调度",
+      "phases": [
+        "Think",
+        "Build",
+        "Prove",
+        "Ship",
+        "Continue"
+      ],
+      "change": "新增",
+      "trigger": "收到实现、缺陷、工程审查或实物问题",
+      "path": "skills/build/engineering-router/SKILL.md",
+      "options": [
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55
+      ],
+      "visual": [
+        "工程路径图",
+        "区分只读分析、构建、验证、硬件评审和服务结项"
+      ],
+      "result": "只查原因走只读分析，改行为交 Build，已有版本走验证，实物改动交硬件分支"
+    },
+    {
+      "idx": 40,
+      "sec": 4,
+      "id": "build",
+      "cn": "构建与缺陷修复",
+      "role": "主责",
+      "kind": "调度+产出",
+      "phases": [
+        "Build",
+        "Prove",
+        "Continue"
+      ],
+      "change": "新增",
+      "trigger": "要实现或修复一个已有验收条件的版本",
+      "path": "skills/build/build/SKILL.md",
+      "options": [
+        41,
+        42,
+        43,
+        44,
+        45,
+        49,
+        38
+      ],
+      "visual": [
+        "改动前后对照",
+        "展示原始路径、改动边界、复测与撤回路径，界面改动配同条件截图或标注为示意"
+      ],
+      "result": "功能按最小端到端增量交付。缺陷先复现再定位根因、最小修复、同路径复测，交变更证据"
+    },
+    {
+      "idx": 41,
+      "sec": 4,
+      "id": "architecture-review",
+      "cn": "架构与影响范围评审",
+      "role": "工具",
+      "kind": "分析+产出",
+      "phases": [
+        "Think",
+        "Build",
+        "Prove"
+      ],
+      "change": "新增",
+      "trigger": "接口、状态、性能或跨模块变更",
+      "path": "skills/build/architecture-review/SKILL.md",
+      "options": [
+        45
+      ],
+      "visual": [
+        "架构依赖图",
+        "标出变化节点、调用方向、风险、受影响接口和回退点"
+      ],
+      "result": "梳理基线、可行方案、依赖与回退，给出技术选择和待决项"
+    },
+    {
+      "idx": 42,
+      "sec": 4,
+      "id": "sprint-zero",
+      "cn": "项目启动准备",
+      "role": "工具",
+      "kind": "分析+产出",
+      "phases": [
+        "Think",
+        "Build"
+      ],
+      "change": "复用",
+      "trigger": "新项目首次启动或更换技术栈",
+      "path": "skills/build/sprint-zero/SKILL.md",
+      "options": [],
+      "visual": [
+        "启动依赖图",
+        "突出最小可运行路径、阻塞项和验证位置"
+      ],
+      "result": "核查环境、工具和最小运行路径，交启动清单"
+    },
+    {
+      "idx": 43,
+      "sec": 4,
+      "id": "sprint-planning",
+      "cn": "冲刺计划",
+      "role": "工具",
+      "kind": "分析+产出",
+      "phases": [
+        "Think",
+        "Build",
+        "Continue"
+      ],
+      "change": "优化",
+      "trigger": "工作跨多人或多个交付周期",
+      "path": "skills/build/sprint-planning/SKILL.md",
+      "options": [
+        44
+      ],
+      "visual": [
+        "任务依赖图",
+        "标出关键路径、可并行工作、责任人和完成条件"
+      ],
+      "result": "分解可验证单元、串行前置、并行边界、负责人和完成条件，交任务板"
+    },
+    {
+      "idx": 44,
+      "sec": 4,
+      "id": "daily-standup",
+      "cn": "团队同步",
+      "role": "工具",
+      "kind": "收集+产出",
+      "phases": [
+        "Build",
+        "Continue"
+      ],
+      "change": "复用",
+      "trigger": "团队协作存在阻碍或交接",
+      "path": "skills/build/daily-standup/SKILL.md",
+      "options": [],
+      "visual": [
+        "阻塞看板",
+        "按已完成、进行中、阻塞与待决策排列，标责任人与解锁动作"
+      ],
+      "result": "收集进展与阻塞，交负责人、依赖和待决事项"
+    },
+    {
+      "idx": 45,
+      "sec": 4,
+      "id": "verification",
+      "cn": "验证与独立反证",
+      "role": "主责",
+      "kind": "分析+产出",
+      "phases": [
+        "Build",
+        "Prove",
+        "Ship",
+        "Continue"
+      ],
+      "change": "新增",
+      "trigger": "需要证明实现或修复满足要求",
+      "path": "skills/build/verification/SKILL.md",
+      "options": [
+        46,
+        47,
+        48,
+        49
+      ],
+      "visual": [
+        "验证矩阵",
+        "按需求和版本展示正例、反例、失败、通过、未测和证据链接"
+      ],
+      "result": "按原任务、相同版本和真实入口查结果。先确认反例会失败，再接受正例，列通过、失败、未测和证据"
+    },
+    {
+      "idx": 46,
+      "sec": 4,
+      "id": "sprint-review",
+      "cn": "增量演示与用户评审",
+      "role": "工具",
+      "kind": "收集+分析",
+      "phases": [
+        "Build",
+        "Prove",
+        "Continue"
+      ],
+      "change": "优化",
+      "trigger": "已有可演示成果，需要反馈",
+      "path": "skills/build/sprint-review/SKILL.md",
+      "options": [
+        4
+      ],
+      "visual": [
+        "演示反馈板",
+        "对齐用户任务、现场行为、观察原话与优先级调整"
+      ],
+      "result": "交现场记录、未完成项、反馈与优先级变化"
+    },
+    {
+      "idx": 47,
+      "sec": 4,
+      "id": "retrospective",
+      "cn": "复盘与防止复发",
+      "role": "交付",
+      "kind": "分析+产出",
+      "phases": [
+        "Prove",
+        "Continue"
+      ],
+      "change": "优化",
+      "trigger": "迭代结束或问题重复出现",
+      "path": "skills/build/retrospective/SKILL.md",
+      "options": [
+        45
+      ],
+      "visual": [
+        "复发预防图",
+        "连接症状、根因、约束、复测与负责人"
+      ],
+      "result": "记录原因、负责人、下一次检查和可防复发的约束"
+    },
+    {
+      "idx": 48,
+      "sec": 4,
+      "id": "launch-checklist",
+      "cn": "上线与交付就绪检查",
+      "role": "交付",
+      "kind": "分析+产出",
+      "phases": [
+        "Prove",
+        "Ship"
+      ],
+      "change": "优化",
+      "trigger": "软件首发、硬件首批或版本升级",
+      "path": "skills/launch/launch-checklist/SKILL.md",
+      "options": [
+        45,
+        55
+      ],
+      "visual": [
+        "发布就绪图",
+        "逐项标出通过、阻塞、未测、回退入口和负责人"
+      ],
+      "result": "检查功能、运营、适用合规证据、回退、支持和未决风险，回传就绪意见"
+    },
+    {
+      "idx": 49,
+      "sec": 4,
+      "id": "service-delivery",
+      "cn": "服务交付、变更与验收",
+      "role": "交付",
+      "kind": "收集+产出",
+      "phases": [
+        "Build",
+        "Prove",
+        "Ship",
+        "Continue"
+      ],
+      "change": "新增",
+      "trigger": "项目开始交付、收到额外修改要求或进入结项",
+      "path": "skills/build/service-delivery/SKILL.md",
+      "options": [
+        37,
+        63
+      ],
+      "visual": [
+        "交付验收时间轴",
+        "显示范围基线、修改次数、超范围变更、确认人和结项证据"
+      ],
+      "result": "按确认的范围逐项核对版本、修改次数和验收证据。超范围列增量工时、费用、延期和确认人。交变更记录、待验清单或结项单。"
+    },
+    {
+      "idx": 50,
+      "sec": 4,
+      "id": "hardware-review",
+      "cn": "硬件工程与制造评审",
+      "role": "主责",
+      "kind": "调度+分析",
+      "phases": [
+        "Think",
+        "Build",
+        "Prove",
+        "Ship",
+        "Continue"
+      ],
+      "change": "新增",
+      "trigger": "有实体产品或设计变更",
+      "path": "skills/build/hardware-review/SKILL.md",
+      "options": [
+        36,
+        51,
+        52,
+        53,
+        54,
+        55
+      ],
+      "visual": [
+        "硬件变更影响图",
+        "连接结构、电路、固件、制造、成本和复测项目，区分版本"
+      ],
+      "result": "根据版本和变更范围挑专项，综合接口、功耗、可制造性、成本与复测缺口"
+    },
+    {
+      "idx": 51,
+      "sec": 4,
+      "id": "mechanical-review",
+      "cn": "工业设计、机械结构与装配",
+      "role": "工具",
+      "kind": "分析+产出",
+      "phases": [
+        "Think",
+        "Build",
+        "Prove"
+      ],
+      "change": "新增",
+      "trigger": "改外壳、屏幕、按键、接口或制作模具",
+      "path": "skills/build/mechanical-review/SKILL.md",
+      "options": [
+        36
+      ],
+      "visual": [
+        "装配与干涉图",
+        "以图纸尺寸为准绘制公差、接口和干涉点，可附无尺寸的生成式外观概念图"
+      ],
+      "result": "核对人机、材料、尺寸链、公差、干涉、装配和工艺，交问题清单与实装测试计划"
+    },
+    {
+      "idx": 52,
+      "sec": 4,
+      "id": "electronics-review",
+      "cn": "器件、原理图、PCB 与 BOM 评审",
+      "role": "工具",
+      "kind": "收集+分析+产出",
+      "phases": [
+        "Think",
+        "Build",
+        "Prove"
+      ],
+      "change": "新增",
+      "trigger": "换器件、改板或需要核对成本基线",
+      "path": "skills/build/electronics-review/SKILL.md",
+      "options": [
+        61
+      ],
+      "visual": [
+        "接口与物料映射",
+        "把位号、料号、装配版本与风险连接，引用原理图位置，禁止生成图替代真实接线"
+      ],
+      "result": "按板号、装配变体、位号、料号和数量查冲突，按需检查网络、布局与工厂能力，交受控 BOM 缺口"
+    },
+    {
+      "idx": 53,
+      "sec": 4,
+      "id": "firmware-verification",
+      "cn": "固件与设备 UI 验证",
+      "role": "工具",
+      "kind": "分析+产出",
+      "phases": [
+        "Build",
+        "Prove",
+        "Continue"
+      ],
+      "change": "新增",
+      "trigger": "驱动、交互、显示、通信或功耗发生变化",
+      "path": "skills/build/firmware-verification/SKILL.md",
+      "options": [
+        45
+      ],
+      "visual": [
+        "事件对时图",
+        "同轴标输入、固件事件、界面前后帧与时间差，分开模拟和真机"
+      ],
+      "result": "按板卡和固件版本设计回归，交模拟与真机的分列结果、日志和未测工况"
+    },
+    {
+      "idx": 54,
+      "sec": 4,
+      "id": "compliance-plan",
+      "cn": "认证与合规证据规划",
+      "role": "工具",
+      "kind": "收集+分析+产出",
+      "phases": [
+        "Think",
+        "Build",
+        "Prove",
+        "Ship"
+      ],
+      "change": "新增",
+      "trigger": "首发市场、品类、无线或电源方案改变",
+      "path": "skills/build/compliance-plan/SKILL.md",
+      "options": [
+        36
+      ],
+      "visual": [
+        "证据覆盖表",
+        "按地区、版本和适用条件展示权威来源、送测情况与缺口"
+      ],
+      "result": "按地区与型号列须向权威来源核查的事项、送测条件、负责人和缺口"
+    },
+    {
+      "idx": 55,
+      "sec": 4,
+      "id": "production-validation",
+      "cn": "试产、质量与量产准备评估",
+      "role": "交付",
+      "kind": "分析+产出",
+      "phases": [
+        "Build",
+        "Prove",
+        "Ship",
+        "Continue"
+      ],
+      "change": "新增",
+      "trigger": "准备投入模具、试产或扩大批量",
+      "path": "skills/build/production-validation/SKILL.md",
+      "options": [
+        45,
+        52,
+        54
+      ],
+      "visual": [
+        "试产阶段图",
+        "分列 EVT、DVT、PVT 的独立样本、良率、缺陷及放行依据"
+      ],
+      "result": "按 EVT 功能、DVT 设计可靠性、PVT 工艺良率分列证据，交独立样品数、复测、缺陷关闭及放行建议"
+    },
+    {
+      "idx": 56,
+      "sec": 5,
+      "id": "business-router",
+      "cn": "创业经营 Router",
+      "role": "分控",
+      "kind": "调度",
+      "phases": [
+        "Think",
+        "Build",
+        "Prove",
+        "Ship",
+        "Continue"
+      ],
+      "change": "新增",
+      "trigger": "方向选择、定价、客户、上市、融资或增长",
+      "path": "skills/business/business-router/SKILL.md",
+      "options": [
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69
+      ],
+      "visual": [
+        "经营决策图",
+        "区分投入、获客、成本、上市、融资与增长问题"
+      ],
+      "result": "按当前经营决定选下方主责。产品早期可先评估目标价，付款前查周度现金"
+    },
+    {
+      "idx": 57,
+      "sec": 5,
+      "id": "venture-review",
+      "cn": "创业方向与投入判断",
+      "role": "主责",
+      "kind": "分析+产出",
+      "phases": [
+        "Think",
+        "Prove",
+        "Ship",
+        "Continue"
+      ],
+      "change": "新增",
+      "trigger": "比较创意或准备投入研发、模具、库存",
+      "path": "skills/business/venture-review/SKILL.md",
+      "options": [
+        12,
+        30,
+        58,
+        59,
+        62
+      ],
+      "visual": [
+        "创业机会矩阵",
+        "按需求证据、成本、资源和风险对照备选项目，写出可推翻建议的条件"
+      ],
+      "result": "结合需求、竞争、工程、资源和回收风险，交优先方向、机会成本、反证和停止条件"
+    },
+    {
+      "idx": 58,
+      "sec": 5,
+      "id": "first-customer-discovery",
+      "cn": "首批客户、试用伙伴和社区发现",
+      "role": "工具",
+      "kind": "收集+分析+产出",
+      "phases": [
+        "Think",
+        "Prove",
+        "Ship",
+        "Continue"
+      ],
+      "change": "新增",
+      "trigger": "用户对象已明确但缺试用者、门店或渠道商",
+      "path": "skills/business/first-customer-discovery/SKILL.md",
+      "options": [
+        16,
+        14
+      ],
+      "visual": [
+        "首客筛选图",
+        "区分公开线索、已核实、可接触、实际回应和试用，不展示私人联系信息"
+      ],
+      "result": "普通消费品从社区和评论找场景，专业设备找公开表达需求的机构。核原帖和日期，交候选、排除理由及邀约草稿"
+    },
+    {
+      "idx": 59,
+      "sec": 5,
+      "id": "unit-economics",
+      "cn": "定价约束与单件利润",
+      "role": "主责",
+      "kind": "分析+产出",
+      "phases": [
+        "Think",
+        "Prove",
+        "Ship",
+        "Continue"
+      ],
+      "change": "新增",
+      "trigger": "确定销售渠道、选方案或报价变化",
+      "path": "skills/business/unit-economics/SKILL.md",
+      "options": [
+        60,
+        61,
+        62,
+        63
+      ],
+      "visual": [
+        "单件贡献瀑布图",
+        "净收入逐项扣除变动成本，单列贡献、固定投入、保本量与现金流"
+      ],
+      "result": "按净收入减完整变动成本算每件贡献与贡献率，单列固定投入、回本销量和情景。反推目标整机成本"
+    },
+    {
+      "idx": 60,
+      "sec": 5,
+      "id": "pricing-strategy",
+      "cn": "定价与报价测试",
+      "role": "工具",
+      "kind": "收集+分析",
+      "phases": [
+        "Think",
+        "Prove",
+        "Ship",
+        "Continue"
+      ],
+      "change": "新增",
+      "trigger": "需要验证价格区间、收费单位或套餐",
+      "path": "skills/business/pricing-strategy/SKILL.md",
+      "options": [
+        13
+      ],
+      "visual": [
+        "价格区间图",
+        "分开展示问卷、竞品标价与实付价，标样本、时间和未覆盖区间"
+      ],
+      "result": "比较同类成交、真实问卷及试销，交价格区间和带价格的行动测试"
+    },
+    {
+      "idx": 61,
+      "sec": 5,
+      "id": "supplier-sourcing",
+      "cn": "供应商询价与采购比较",
+      "role": "工具",
+      "kind": "收集+分析+产出",
+      "phases": [
+        "Think",
+        "Build",
+        "Prove",
+        "Ship",
+        "Continue"
+      ],
+      "change": "新增",
+      "trigger": "硬件打样、备货或已有报价要比选",
+      "path": "skills/business/supplier-sourcing/SKILL.md",
+      "options": [
+        52
+      ],
+      "visual": [
+        "供应商比较矩阵",
+        "在同一规格和数量下对比单价、MOQ、付款、交期与有效期"
+      ],
+      "result": "从受控规格、批量和验收标准生成询价草稿，比较数量阶梯、最小量、良率、账期、交期与报价有效期"
+    },
+    {
+      "idx": 62,
+      "sec": 5,
+      "id": "cashflow-planning",
+      "cn": "现金流与备货资金管理",
+      "role": "交付",
+      "kind": "分析+产出",
+      "phases": [
+        "Think",
+        "Prove",
+        "Ship",
+        "Continue"
+      ],
+      "change": "新增",
+      "trigger": "将付定金、尾款、制作费或回款有延迟",
+      "path": "skills/business/cashflow-planning/SKILL.md",
+      "options": [
+        61
+      ],
+      "visual": [
+        "现金流折线图",
+        "按周画入账、出账和期末余额，标最低点、资金缺口和预测区间"
+      ],
+      "result": "按周列可用余额、实际付款与回款、最低余额与缺口。滚动 13 周，必要时延长至完整周期"
+    },
+    {
+      "idx": 63,
+      "sec": 5,
+      "id": "service-capacity",
+      "cn": "服务产能与报价可行性",
+      "role": "工具",
+      "kind": "分析+产出",
+      "phases": [
+        "Think",
+        "Build",
+        "Continue"
+      ],
+      "change": "新增",
+      "trigger": "承接新项目、长期顾问或月度内容代制前",
+      "path": "skills/business/service-capacity/SKILL.md",
+      "options": [
+        37
+      ],
+      "visual": [
+        "服务产能图",
+        "按角色分配可用工时、沟通、交付、修改及缓冲，标瓶颈与可接单数"
+      ],
+      "result": "按可交付工时、售出率、每单制作与沟通修改时间算最大单量，列重做、外包及空闲风险。交可接单量、价格下限和排期。"
+    },
+    {
+      "idx": 64,
+      "sec": 5,
+      "id": "go-to-market",
+      "cn": "上市、渠道与推广策略",
+      "role": "主责",
+      "kind": "分析+产出",
+      "phases": [
+        "Think",
+        "Prove",
+        "Ship",
+        "Continue"
+      ],
+      "change": "优化",
+      "trigger": "要确定第一批客户、主渠道和发布节奏",
+      "path": "skills/launch/go-to-market/SKILL.md",
+      "options": [
+        58,
+        32,
+        71,
+        75,
+        48,
+        81
+      ],
+      "visual": [
+        "市场进入路径图",
+        "展示人群、主渠道、触点、成交动作、履约及退出条件"
+      ],
+      "result": "按直销、经销、众筹或服务试单选一条主路径，列价格、承诺依据、成本、目标和停损"
+    },
+    {
+      "idx": 65,
+      "sec": 5,
+      "id": "pitch-deck",
+      "cn": "商业路演与融资材料",
+      "role": "主责",
+      "kind": "产出",
+      "phases": [
+        "Think",
+        "Build",
+        "Ship"
+      ],
+      "change": "优化",
+      "trigger": "已有项目事实，准备融资或商业展示",
+      "path": "skills/launch/pitch-deck/SKILL.md",
+      "options": [
+        66,
+        62,
+        76,
+        77,
+        78,
+        80,
+        79
+      ],
+      "visual": [
+        "逐页路演分镜",
+        "每页一个主张搭配证据图，生成图仅作故事场景，实测与预测分层"
+      ],
+      "result": "给受众、时长、论据与资金用途，按需借叙事、开场和包装，交逐页结构、演讲稿及投资人问答"
+    },
+    {
+      "idx": 66,
+      "sec": 5,
+      "id": "investor-research",
+      "cn": "融资策略与投资人研究",
+      "role": "工具",
+      "kind": "收集+分析+产出",
+      "phases": [
+        "Think",
+        "Ship",
+        "Continue"
+      ],
+      "change": "新增",
+      "trigger": "确定融资轮次、金额、用途与接触对象",
+      "path": "skills/business/investor-research/SKILL.md",
+      "options": [
+        62
+      ],
+      "visual": [
+        "投资人匹配矩阵",
+        "按轮次、领域、地域、可核实的投资记录与潜在冲突分列"
+      ],
+      "result": "由现金缺口和下一里程碑确定需求，核对投资偏好、阶段、地域和潜在冲突，交依据及短名单"
+    },
+    {
+      "idx": 67,
+      "sec": 5,
+      "id": "growth-experiment",
+      "cn": "增长实验与经营复盘",
+      "role": "主责",
+      "kind": "分析+产出",
+      "phases": [
+        "Prove",
+        "Ship",
+        "Continue"
+      ],
+      "change": "优化",
+      "trigger": "已有真实用户、渠道或交付数据而增长停滞",
+      "path": "skills/growth/growth-experiment/SKILL.md",
+      "options": [
+        68,
+        69,
+        4,
+        28
+      ],
+      "visual": [
+        "增长实验图",
+        "按同一队列和时间窗比较基线、实验组、目标指标与护栏"
+      ],
+      "result": "针对一个瓶颈设队列、样本、时窗、主指标和护栏，交实验结论并复用学习记录"
+    },
+    {
+      "idx": 68,
+      "sec": 5,
+      "id": "north-star-metric",
+      "cn": "北极星指标",
+      "role": "工具",
+      "kind": "分析+产出",
+      "phases": [
+        "Think",
+        "Prove",
+        "Continue"
+      ],
+      "change": "复用",
+      "trigger": "核心用户价值尚未形成统一度量",
+      "path": "skills/growth/north-star-metric/SKILL.md",
+      "options": [
+        69
+      ],
+      "visual": [
+        "指标驱动树",
+        "连接核心价值、驱动因素、分母、统计周期与护栏"
+      ],
+      "result": "定义指标、分母、统计周期、驱动因素和护栏，交增长实验"
+    },
+    {
+      "idx": 69,
+      "sec": 5,
+      "id": "aha-moment",
+      "cn": "关键价值体验分析",
+      "role": "工具",
+      "kind": "分析",
+      "phases": [
+        "Prove",
+        "Continue"
+      ],
+      "change": "复用",
+      "trigger": "注册多但激活、复用或续费弱",
+      "path": "skills/growth/aha-moment/SKILL.md",
+      "options": [
+        4
+      ],
+      "visual": [
+        "首次成功路径图",
+        "标明候选行为、到达与流失，分队列比较后续留存"
+      ],
+      "result": "按队列找首次成功行为和路径损耗，交有待检验的候选事件"
+    },
+    {
+      "idx": 70,
+      "sec": 6,
+      "id": "content-router",
+      "cn": "内容创业 Router",
+      "role": "分控",
+      "kind": "调度",
+      "phases": [
+        "Think",
+        "Build",
+        "Prove",
+        "Ship",
+        "Continue"
+      ],
+      "change": "新增",
+      "trigger": "账号、栏目、脚本、视频、文章、路演表达、分发或变现",
+      "path": "skills/content/content-router/SKILL.md",
+      "options": [
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83
+      ],
+      "visual": [
+        "内容路由图",
+        "区分定位、选题、制作、分发、变现和只借用表达的任务"
+      ],
+      "result": "判断需要发现、表达、生产、发布、复盘或变现。受邀协作时只交请求的片段"
+    },
+    {
+      "idx": 71,
+      "sec": 6,
+      "id": "content-planning",
+      "cn": "内容策划与栏目规划",
+      "role": "主责",
+      "kind": "调度+产出",
+      "phases": [
+        "Think",
+        "Build",
+        "Ship",
+        "Continue"
+      ],
+      "change": "新增",
+      "trigger": "需要持续经营账号、专题或品牌内容",
+      "path": "skills/content/content-planning/SKILL.md",
+      "options": [
+        2,
+        72,
+        4,
+        73,
+        74,
+        75
+      ],
+      "visual": [
+        "栏目内容日历",
+        "按周期排选题、媒介、所需素材、负责人和复盘日"
+      ],
+      "result": "明确传播或转化目标、受众、有效案例和可用产能。交栏目、选题池、参考作品拆解、每周排期及瓶颈。"
+    },
+    {
+      "idx": 72,
+      "sec": 6,
+      "id": "audience-signals",
+      "cn": "受众问题与内容素材采集",
+      "role": "工具",
+      "kind": "收集",
+      "phases": [
+        "Think",
+        "Prove",
+        "Continue"
+      ],
+      "change": "新增",
+      "trigger": "需要用户在问什么、哪些表达引起误解",
+      "path": "skills/content/audience-signals/SKILL.md",
+      "options": [
+        6
+      ],
+      "visual": [
+        "受众信号卡",
+        "保留来源、日期、原话、使用许可和未解问题"
+      ],
+      "result": "整理公开问答、评论、搜索线索、访谈与一手案例，交来源卡和授权缺口"
+    },
+    {
+      "idx": 73,
+      "sec": 6,
+      "id": "content-positioning",
+      "cn": "账号与栏目定位",
+      "role": "工具",
+      "kind": "分析+产出",
+      "phases": [
+        "Think",
+        "Ship",
+        "Continue"
+      ],
+      "change": "新增",
+      "trigger": "不知道持续为谁提供什么价值",
+      "path": "skills/content/content-positioning/SKILL.md",
+      "options": [
+        14
+      ],
+      "visual": [
+        "账号定位图",
+        "标出目标受众、持续价值、内容支柱和可观察目标"
+      ],
+      "result": "先明确是扩大认知还是获得合适客户，再决定主平台、栏目、受众与持续价值。前者看触达和分享，后者看有效咨询和成交。"
+    },
+    {
+      "idx": 74,
+      "sec": 6,
+      "id": "topic-selection",
+      "cn": "选题筛选与角度比较",
+      "role": "工具",
+      "kind": "分析+产出",
+      "phases": [
+        "Think",
+        "Build",
+        "Continue"
+      ],
+      "change": "新增",
+      "trigger": "素材多、切入点不确定",
+      "path": "skills/content/topic-selection/SKILL.md",
+      "options": [
+        72
+      ],
+      "visual": [
+        "选题优先矩阵",
+        "并排展示相关性、新意、证据、生产成本和选择原因"
+      ],
+      "result": "比较相关性、新意、可用证据、制作成本和转化目标，给首选角度、备选和淘汰理由"
+    },
+    {
+      "idx": 75,
+      "sec": 6,
+      "id": "content-production",
+      "cn": "多形式内容制作",
+      "role": "主责",
+      "kind": "产出",
+      "phases": [
+        "Think",
+        "Build",
+        "Ship"
+      ],
+      "change": "新增",
+      "trigger": "已有选题或素材，要做具体稿件",
+      "path": "skills/content/content-production/SKILL.md",
+      "options": [
+        76,
+        77,
+        78,
+        79,
+        80
+      ],
+      "visual": [
+        "内容分镜与版式",
+        "生成关键画面概念稿，配时间码、口播、字幕、镜头或图文版面及素材出处"
+      ],
+      "result": "按媒介交文章、口播、分镜、画面素材清单及字幕稿。区分稿件、可用素材与已渲染成片"
+    },
+    {
+      "idx": 76,
+      "sec": 6,
+      "id": "narrative-design",
+      "cn": "叙事结构与论证",
+      "role": "工具",
+      "kind": "分析+产出",
+      "phases": [
+        "Think",
+        "Build",
+        "Ship"
+      ],
+      "change": "新增",
+      "trigger": "故事散、主张无证据或路演逻辑断裂",
+      "path": "skills/content/narrative-design/SKILL.md",
+      "options": [
+        80
+      ],
+      "visual": [
+        "叙事节奏图",
+        "标出情境、冲突、转折、行动、证据和结尾的篇幅分配"
+      ],
+      "result": "按受众选择情境、矛盾、选择、行动、证据与下一步，交故事骨架和论据顺序"
+    },
+    {
+      "idx": 77,
+      "sec": 6,
+      "id": "opening-hook",
+      "cn": "开场与第一屏",
+      "role": "工具",
+      "kind": "产出",
+      "phases": [
+        "Think",
+        "Build",
+        "Prove",
+        "Ship"
+      ],
+      "change": "新增",
+      "trigger": "需要让目标受众快速看懂重点",
+      "path": "skills/content/opening-hook/SKILL.md",
+      "options": [
+        76
+      ],
+      "visual": [
+        "开场分镜",
+        "画出首帧、第一句话、观众疑问和承诺兑现位置，可生成不同开场画面"
+      ],
+      "result": "基于同一可信主张给出短视频开头、文章首段或路演开场及适用理由"
+    },
+    {
+      "idx": 78,
+      "sec": 6,
+      "id": "content-packaging",
+      "cn": "标题、封面与表达包装",
+      "role": "工具",
+      "kind": "产出",
+      "phases": [
+        "Think",
+        "Build",
+        "Prove",
+        "Ship"
+      ],
+      "change": "新增",
+      "trigger": "内容主体已定，需要适配媒介",
+      "path": "skills/content/content-packaging/SKILL.md",
+      "options": [
+        38
+      ],
+      "visual": [
+        "封面与版式对照",
+        "生成可比较的封面方向，用准确文字层标标题、层级、留白与行动引导"
+      ],
+      "result": "复用品牌规范，按需交标题、封面信息层级、摘要、幻灯片页标题和行动引导"
+    },
+    {
+      "idx": 79,
+      "sec": 6,
+      "id": "content-review",
+      "cn": "事实、授权与表达审校",
+      "role": "交付",
+      "kind": "分析+产出",
+      "phases": [
+        "Prove",
+        "Ship"
+      ],
+      "change": "新增",
+      "trigger": "拟对外发布或包含客户、指标、照片和产品承诺",
+      "path": "skills/content/content-review/SKILL.md",
+      "options": [
+        4
+      ],
+      "visual": [
+        "审校批注图",
+        "从标题或画面标注回原始证据、授权状态和待改位置"
+      ],
+      "result": "逐项连回证据，检查授权、隐私、推理跳跃、标题兑现与可读性，交审校稿和待核清单"
+    },
+    {
+      "idx": 80,
+      "sec": 6,
+      "id": "case-study",
+      "cn": "项目案例整理",
+      "role": "交付",
+      "kind": "收集+分析+产出",
+      "phases": [
+        "Prove",
+        "Ship",
+        "Continue"
+      ],
+      "change": "新增",
+      "trigger": "真实项目交付后准备做内容、路演、课件或销售证明",
+      "path": "skills/content/case-study/SKILL.md",
+      "options": [
+        4
+      ],
+      "visual": [
+        "案例时间线",
+        "按背景、选择、实施与结果排版，分开原始记录和补绘示意图"
+      ],
+      "result": "核对问题、方案、关键选择、放弃的路径、贡献人、实测条件和未测项，交内部复盘与获准公开的版本。"
+    },
+    {
+      "idx": 81,
+      "sec": 6,
+      "id": "content-distribution",
+      "cn": "多平台改编与发布计划",
+      "role": "主责",
+      "kind": "产出",
+      "phases": [
+        "Ship",
+        "Continue"
+      ],
+      "change": "新增",
+      "trigger": "同一内容需适配不同平台、受众或时长",
+      "path": "skills/content/content-distribution/SKILL.md",
+      "options": [
+        78,
+        79,
+        82
+      ],
+      "visual": [
+        "平台分发矩阵",
+        "显示同一事实如何适配平台、比例、时长、排期和链接"
+      ],
+      "result": "以同一事实底稿生成平台变体、发布节奏、链接标记和互动预案"
+    },
+    {
+      "idx": 82,
+      "sec": 6,
+      "id": "content-performance",
+      "cn": "内容效果与受众反馈复盘",
+      "role": "交付",
+      "kind": "收集+分析+产出",
+      "phases": [
+        "Prove",
+        "Continue"
+      ],
+      "change": "新增",
+      "trigger": "已有真实发布数据或反馈",
+      "path": "skills/content/content-performance/SKILL.md",
+      "options": [
+        4,
+        67
+      ],
+      "visual": [
+        "内容效果漏斗",
+        "同平台同窗口呈现触达、停留、有效咨询与成交，标明归因限制"
+      ],
+      "result": "按平台和时窗核对触达、停留、完读、收藏、有效咨询与归因，交保留、重做和下期实验"
+    },
+    {
+      "idx": 83,
+      "sec": 6,
+      "id": "content-monetization",
+      "cn": "内容变现与试单设计",
+      "role": "主责",
+      "kind": "分析+产出",
+      "phases": [
+        "Think",
+        "Prove",
+        "Ship",
+        "Continue"
+      ],
+      "change": "新增",
+      "trigger": "准备从关注走向订阅、咨询、课程、赞助或产品销售",
+      "path": "skills/content/content-monetization/SKILL.md",
+      "options": [
+        72,
+        60,
+        23,
+        24,
+        59,
+        37,
+        63
+      ],
+      "visual": [
+        "变现路径图",
+        "连接受众、内容、产品、报价、试单、履约与复购，标最需要验证的环节"
+      ],
+      "result": "检查内容、受众和产品是否匹配。选平台收益、代制、品牌合作或自有产品中的一种，交转化路径与试单指标。"
+    }
+  ]
+}

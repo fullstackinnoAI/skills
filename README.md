@@ -1,170 +1,178 @@
 # Fullstackinno Skills
 
-> 从 0 到 1 的创业方法论技能库 🚀
+面向软件、智能硬件、服务和内容创业的 83 项可组合方法。每次选择能够解决当前问题的最少步骤。
 
-为 AI 编程助手（Claude Code、Codex 等）打造的一套可组合的创业实践技能，融合 **设计思维、产品思维、精益创业和敏捷开发**，帮助创业者系统化地从想法走向产品市场匹配（Product-Market Fit）。
+## 先看交互地图
 
-此外还提供独立的 **Spark（灵感火花）** 区域，用于碎片化信息收集、知识整理和灵感管理 —— 作为贯穿创业全流程的知识引擎。
+将仓库下载并解压，使用浏览器打开 [docs/explorer.html](docs/explorer.html)。保留相邻的概念插图。页面离线运行，不会读取账号或发送输入。
 
----
+- **架构地图** 可在六个板块与公共能力之间切换。按阶段、功能或层级筛选，查看工作方法、SKILL.md 完整原文和上下游。
+- **调度实验室** 提供 13 个任务场景和所有单项入口。选择缺口，逐步查看实际规则计算的路径、跳过项及交回位置，可导出 JSON 或执行说明。
+- **图解示例** 展示概念图、交互状态、画布、用户旅程、单件贡献和服务验收。示例为假设，未做样机测试。
 
-## 为什么需要这些技能？
+## 使用方式
 
-创业中最常见的失败模式，以及技能如何解决：
+直接指定下方的技能名，或使用 fullstackinno-router 从现有证据开始。宿主可能为名称添加命名空间。已知任务可跳过总控，未知任务选一个主责板块。缺资料可先形成取证计划。AI 实际执行取决于宿主与授权，浏览器及命令行只规划调用，不运行模型、部署或发布。
 
-1. **构建没人需要的产品** → 通过设计思维和精益验证技能，在写代码之前就验证需求
-2. **范围蔓延、产品永远做不完** → 通过 MVP 定义和冲刺规划，聚焦最小可行产品
-3. **不知道下一步该做什么** → 通过阶段式路由系统，随时知道处于哪个创业阶段
-4. **团队协作混乱** → 通过敏捷实践技能（站会、回顾、评审），建立高效节奏
-5. **增长停滞** → 通过增长实验和北极星指标，数据驱动地迭代
-
----
-
-## 安装
-
-### 方式一：通过 npx（推荐）
-
-```bash
-npx skills@latest add fullstackinno/skills
+```mermaid
+flowchart TD
+  t["创业总控"] --> a{"任务明确？"}
+  a -->|是| s["单项技能"]
+  a -->|否| b["主责板块"]
+  b --> c{"当前缺口"}
+  c -->|来自别的板块| d["借用专项能力"]
+  c -->|本板块| s
+  d --> e["主责汇总"]
+  s --> e
+  e --> f{"证据与交付"}
+  f -->|未满足| g["明示缺项与验证动作"]
+  f -->|满足| h["图文交付后停止"]
 ```
 
-### 方式二：作为 Claude Code 插件
+### 项目内示例
 
-```
-/plugin marketplace add fullstackinno/skills
-```
+- 只要一句 HMW，直接调用 problem-statement。创意不明才由 ideation 挑选研究方法。
+- 软件、硬件和服务分别定义范围。服务包约定成果、轮次、排除项、验收凭据及结束事件。定价、试单和履约保留独立责任。
+- 商业路演可以借用叙事、开场与包装，商业数字由经营侧核对。原型概念图不得充当实测或客户证言。
 
-### 方式三：手动符号链接
+### 安装和维护
 
-```bash
-bash scripts/link-skills.sh
-```
+本仓库是单插件 marketplace，使用仓库坐标 `fullstackinnoAI/skills` 与插件名 `fullstackinno-skills`。也可依据宿主规范直接加载目标技能目录。自动发现依赖宿主版本。链接整个目录可能不被只扫描一层的宿主发现。插件包含各分组目录。
 
----
+`catalog.json` 维护职责、路由候选、展示元数据与演示场景。SKILL.md 维护操作正文。原 34 项路径保留，所列变更归类相对于初始版本。每项含产出标签的技能都应交付一份适合任务的图形和可读说明。图像生成用于人物情境与外观创意，数值、尺寸、结构关系用有依据的图表。标注事实、假设、决策、未知。
 
-## 技能总览
+本库新增的本地工具只使用标准库。运行命令无需安装依赖。示例中 --direct 跳过外围调度，--none 清空可选项。
 
-### ⚡ Spark：灵感火花（信息收集与知识管理）
-
-*独立于创业流程，贯穿全阶段的知识引擎。主动和被动的信息收集、整理、连接外部知识库。*
-
-| 技能 | 类型 | 说明 |
-|------|------|------|
-| `information-capture` | 用户调用 | 碎片化信息捕获，建立零摩擦的信息流入习惯 |
-| `web-clipper` | 用户调用 | 网页内容剪藏与结构化整理 |
-| `research-synthesis` | 用户调用 | 信息整合与洞察提炼，碎片→结构化知识 |
-| `knowledge-link` | 用户调用 | 知识库连接器，双向同步到 Obsidian、飞书等 |
-| `inspiration-board` | 用户调用 | 灵感看板，收集设计参考、产品创意、视觉素材 |
-
-### 🧭 元技能（Meta）
-
-| 技能 | 类型 | 说明 |
-|------|------|------|
-| `fullstackinno-router` | 用户调用 | 创业阶段总路由：根据你的当前阶段分发到对应技能 |
-| `writing-great-skills` | 模型调用 | 如何编写和编辑符合规范的技能 |
-
-### 🧠 阶段 1：创意与问题定义（设计思维）
-
-| 技能 | 类型 | 说明 |
-|------|------|------|
-| `empathy-interview` | 用户调用 | 设计用户同理心访谈脚本并执行 |
-| `user-persona` | 用户调用 | 基于调研数据创建用户画像 |
-| `problem-statement` | 用户调用 | 重构和精炼问题定义 |
-| `customer-journey-map` | 用户调用 | 绘制用户旅程地图，发现痛点与机会 |
-| `ideation-workshop` | 用户调用 | 结构化创意发散工作坊 |
-
-### 📐 阶段 2：产品定义（产品思维）
-
-| 技能 | 类型 | 说明 |
-|------|------|------|
-| `lean-canvas` | 用户调用 | 填写精益画布，理清商业模式 |
-| `value-proposition` | 用户调用 | 设计价值主张画布 |
-| `user-story-mapping` | 用户调用 | 创建用户故事地图，规划发布节奏 |
-| `competitive-analysis` | 用户调用 | 竞品分析与差异化定位 |
-
-### 🧪 阶段 3：精益验证
-
-| 技能 | 类型 | 说明 |
-|------|------|------|
-| `assumption-testing` | 用户调用 | 识别并按优先级测试关键假设 |
-| `problem-interview` | 用户调用 | 结构化问题访谈 |
-| `landing-page-mvp` | 用户调用 | 设计并验证落地页 MVP |
-| `concierge-mvp` | 用户调用 | 设计门房式 MVP 验证方案 |
-| `pivot-or-persevere` | 用户调用 | 转型还是坚持的决策框架 |
-
-### 🛠 阶段 4：敏捷构建
-
-| 技能 | 类型 | 说明 |
-|------|------|------|
-| `mvp-scope` | 用户调用 | 精确定义 MVP 功能范围 |
-| `sprint-zero` | 用户调用 | 项目启动 Sprint 0 清单 |
-| `sprint-planning` | 用户调用 | 冲刺规划与任务拆解 |
-| `daily-standup` | 用户调用 | 每日站会结构指南 |
-| `sprint-review` | 用户调用 | 冲刺评审演示流程 |
-| `retrospective` | 用户调用 | 团队回顾会议引导 |
-
-### 🚀 阶段 5：发布上线
-
-| 技能 | 类型 | 说明 |
-|------|------|------|
-| `go-to-market` | 用户调用 | 市场进入策略设计 |
-| `launch-checklist` | 用户调用 | 上线前检查清单 |
-| `pitch-deck` | 用户调用 | 融资路演 PPT 结构指导 |
-
-### 📈 阶段 6：增长迭代
-
-| 技能 | 类型 | 说明 |
-|------|------|------|
-| `north-star-metric` | 用户调用 | 定义和追踪北极星指标 |
-| `growth-experiment` | 用户调用 | 设计跑 A/B 增长实验 |
-| `build-measure-learn` | 用户调用 | 构建-测量-学习循环 |
-| `aha-moment` | 用户调用 | 啊哈时刻分析与优化 |
-
----
-
-## 使用流程
-
-```
-你有一个创业想法？
-  → /fullstackinno-router   （总路由，根据阶段分发）
-    → 创意阶段 → empathy-interview → user-persona → problem-statement → ideation-workshop
-    → 产品阶段 → lean-canvas → value-proposition → user-story-mapping
-    → 验证阶段 → assumption-testing → problem-interview → landing-page-mvp → pivot-or-persevere
-    → 构建阶段 → mvp-scope → sprint-zero → sprint-planning → daily-standup → sprint-review → retrospective
-    → 发布阶段 → go-to-market → launch-checklist → pitch-deck
-    → 增长阶段 → north-star-metric → growth-experiment → build-measure-learn → aha-moment
-
-⚡ 贯穿全程 → information-capture → web-clipper → research-synthesis → knowledge-link → inspiration-board
-   （Spark 灵感火花：随时随地收集、整理、连接你的所有碎片化信息和知识库）
+```sh
+node scripts/route.cjs hardware
+node scripts/route.cjs risk app-mvp
+node scripts/route.cjs pitch opening-hook
+node scripts/route.cjs service-product-definition --direct --none
+node scripts/test-routes.cjs
+python scripts/build_explorer.py
 ```
 
----
+### 索引
 
-## 项目结构
+各技能的“方法参考”链接仅用于溯源，不要求安装外部库。使用场景和交付图属于本库设计，所有示例数字都需按项目校准。
 
-```
-fullstackinno-skills/
-├── README.md
-├── CONTEXT.md              # 术语统一定义
-├── GLOSSARY.md             # 方法论术语表
-├── CLAUDE.md               # Agent 加载说明
-├── LICENSE (MIT)
-├── package.json
-├── .claude-plugin/         # Claude Code 插件
-├── scripts/
-│   └── link-skills.sh      # 符号链接安装脚本
-└── skills/
-    ├── spark/              # ⚡ 灵感火花：信息收集与知识管理
-    ├── meta/               # 元技能
-    ├── ideation/           # 阶段1：创意与问题定义
-    ├── product/            # 阶段2：产品定义
-    ├── validation/         # 阶段3：精益验证
-    ├── build/              # 阶段4：敏捷构建
-    ├── launch/             # 阶段5：发布上线
-    └── growth/             # 阶段6：增长迭代
-```
+#### 00 总控与公共能力
 
----
+| 技能 | 任务 | 功能 | 交付或过程示意 |
+|---|---|---|---|
+| [fullstackinno-router](skills/meta/fullstackinno-router/SKILL.md) | 全栈创业总控 | 调度 | 总控路径图 |
+| [project-context](skills/meta/project-context/SKILL.md) | 项目档案与证据记录 | 收集+产出 | 项目证据图 |
+| [decision-interview](skills/meta/decision-interview/SKILL.md) | 创始人决策访谈 | 收集+分析 | 决策依赖图 |
+| [research-synthesis](skills/spark/research-synthesis/SKILL.md) | 资料综合与反馈归纳 | 分析+产出 | 证据矩阵 |
+| [information-capture](skills/spark/information-capture/SKILL.md) | 碎片信息捕获 | 收集 | 线索卡 |
+| [web-clipper](skills/spark/web-clipper/SKILL.md) | 网页剪藏 | 收集 | 来源卡 |
+| [inspiration-board](skills/spark/inspiration-board/SKILL.md) | 设计灵感板 | 收集+产出 | 参考拼贴板 |
+| [knowledge-link](skills/spark/knowledge-link/SKILL.md) | 知识库连接 | 产出 | 知识关联图 |
+| [writing-great-skills](skills/meta/writing-great-skills/SKILL.md) | 技能编写与评估 | 产出 | 技能调用图 |
+
+#### 01 设计思维
+
+| 技能 | 任务 | 功能 | 交付或过程示意 |
+|---|---|---|---|
+| [design-thinking-router](skills/ideation/design-thinking-router/SKILL.md) | 设计思维 Router | 调度 | 研究分流图 |
+| [ideation](skills/ideation/ideation/SKILL.md) | 想法阶段枢纽 | 调度+产出 | 机会分支图 |
+| [market-research](skills/ideation/market-research/SKILL.md) | 市场调研与规模估算 | 收集+分析+产出 | 市场规模图 |
+| [competitive-analysis](skills/product/competitive-analysis/SKILL.md) | 竞品和替代方案分析 | 收集+分析+产出 | 替代方案矩阵 |
+| [user-persona](skills/ideation/user-persona/SKILL.md) | 用户画像制定 | 分析+产出 | 行为画像卡 |
+| [empathy-interview](skills/ideation/empathy-interview/SKILL.md) | 探索性用户访谈 | 收集+产出 | 访谈时间轴 |
+| [review-mining](skills/ideation/review-mining/SKILL.md) | 竞品评价挖掘 | 收集+分析 | 评论分布图 |
+| [customer-journey-map](skills/ideation/customer-journey-map/SKILL.md) | 用户体验地图绘制 | 分析+产出 | 体验地图 |
+| [problem-statement](skills/ideation/problem-statement/SKILL.md) | 问题定义与 How Might We | 分析+产出 | 问题树与 HMW |
+| [ideation-workshop](skills/ideation/ideation-workshop/SKILL.md) | 创意发散与方案筛选 | 分析+产出 | 方案对照板 |
+
+#### 02 精益创业
+
+| 技能 | 任务 | 功能 | 交付或过程示意 |
+|---|---|---|---|
+| [lean-startup-router](skills/validation/lean-startup-router/SKILL.md) | 精益创业 Router | 调度 | 实验选择树 |
+| [assumption-testing](skills/validation/assumption-testing/SKILL.md) | 假设识别与实验设计 | 分析+产出 | 风险矩阵 |
+| [problem-interview](skills/validation/problem-interview/SKILL.md) | 真实问题验证访谈 | 收集+分析 | 行为证据链 |
+| [landing-page-mvp](skills/validation/landing-page-mvp/SKILL.md) | Landing Page MVP | 产出+收集 | 首屏线框和转化漏斗 |
+| [concierge-mvp](skills/validation/concierge-mvp/SKILL.md) | 人工服务 MVP | 产出+收集 | 人工服务蓝图 |
+| [app-mvp](skills/validation/app-mvp/SKILL.md) | App MVP 与交互验证 | 产出+收集 | 交互原型与状态图 |
+| [hardware-prototype](skills/validation/hardware-prototype/SKILL.md) | 外观或功能样机验证 | 产出+收集 | 样机使用分镜 |
+| [pivot-or-persevere](skills/validation/pivot-or-persevere/SKILL.md) | 继续、转向、补证或停止 | 分析+产出 | 决策树 |
+| [build-measure-learn](skills/growth/build-measure-learn/SKILL.md) | 构建、测量与学习记录 | 分析+产出 | 学习闭环图 |
+
+#### 03 产品思维
+
+| 技能 | 任务 | 功能 | 交付或过程示意 |
+|---|---|---|---|
+| [product-router](skills/product/product-router/SKILL.md) | 产品思维 Router | 调度 | 产品形态图 |
+| [lean-canvas](skills/product/lean-canvas/SKILL.md) | 精益画布与商业定义 | 分析+产出 | 九格 Lean Canvas |
+| [value-proposition](skills/product/value-proposition/SKILL.md) | 价值主张 | 分析+产出 | 价值主张画布 |
+| [product-positioning](skills/product/product-positioning/SKILL.md) | 产品定位 | 分析+产出 | 定位对比图 |
+| [mvp-scope](skills/build/mvp-scope/SKILL.md) | MVP 功能取舍 | 分析+产出 | 首版范围图 |
+| [user-story-mapping](skills/product/user-story-mapping/SKILL.md) | 用户故事地图 | 分析+产出 | 用户故事地图 |
+| [product-requirements](skills/product/product-requirements/SKILL.md) | PRD 撰写 | 产出 | 产品流程与验收表 |
+| [hardware-requirements](skills/product/hardware-requirements/SKILL.md) | 硬件产品与系统需求 | 分析+产出 | 系统框图 |
+| [service-product-definition](skills/product/service-product-definition/SKILL.md) | 服务产品定义 | 分析+产出 | 服务范围与验收图 |
+| [design-system](skills/product/design-system/SKILL.md) | 生成与维护 DESIGN.md | 分析+产出 | 设计规范样张 |
+
+#### 04 工程管理
+
+| 技能 | 任务 | 功能 | 交付或过程示意 |
+|---|---|---|---|
+| [engineering-router](skills/build/engineering-router/SKILL.md) | 工程管理 Router | 调度 | 工程路径图 |
+| [build](skills/build/build/SKILL.md) | 构建与缺陷修复 | 调度+产出 | 改动前后对照 |
+| [architecture-review](skills/build/architecture-review/SKILL.md) | 架构与影响范围评审 | 分析+产出 | 架构依赖图 |
+| [sprint-zero](skills/build/sprint-zero/SKILL.md) | 项目启动准备 | 分析+产出 | 启动依赖图 |
+| [sprint-planning](skills/build/sprint-planning/SKILL.md) | 冲刺计划 | 分析+产出 | 任务依赖图 |
+| [daily-standup](skills/build/daily-standup/SKILL.md) | 团队同步 | 收集+产出 | 阻塞看板 |
+| [verification](skills/build/verification/SKILL.md) | 验证与独立反证 | 分析+产出 | 验证矩阵 |
+| [sprint-review](skills/build/sprint-review/SKILL.md) | 增量演示与用户评审 | 收集+分析 | 演示反馈板 |
+| [retrospective](skills/build/retrospective/SKILL.md) | 复盘与防止复发 | 分析+产出 | 复发预防图 |
+| [launch-checklist](skills/launch/launch-checklist/SKILL.md) | 上线与交付就绪检查 | 分析+产出 | 发布就绪图 |
+| [service-delivery](skills/build/service-delivery/SKILL.md) | 服务交付、变更与验收 | 收集+产出 | 交付验收时间轴 |
+| [hardware-review](skills/build/hardware-review/SKILL.md) | 硬件工程与制造评审 | 调度+分析 | 硬件变更影响图 |
+| [mechanical-review](skills/build/mechanical-review/SKILL.md) | 工业设计、机械结构与装配 | 分析+产出 | 装配与干涉图 |
+| [electronics-review](skills/build/electronics-review/SKILL.md) | 器件、原理图、PCB 与 BOM 评审 | 收集+分析+产出 | 接口与物料映射 |
+| [firmware-verification](skills/build/firmware-verification/SKILL.md) | 固件与设备 UI 验证 | 分析+产出 | 事件对时图 |
+| [compliance-plan](skills/build/compliance-plan/SKILL.md) | 认证与合规证据规划 | 收集+分析+产出 | 证据覆盖表 |
+| [production-validation](skills/build/production-validation/SKILL.md) | 试产、质量与量产准备评估 | 分析+产出 | 试产阶段图 |
+
+#### 05 创业经营
+
+| 技能 | 任务 | 功能 | 交付或过程示意 |
+|---|---|---|---|
+| [business-router](skills/business/business-router/SKILL.md) | 创业经营 Router | 调度 | 经营决策图 |
+| [venture-review](skills/business/venture-review/SKILL.md) | 创业方向与投入判断 | 分析+产出 | 创业机会矩阵 |
+| [first-customer-discovery](skills/business/first-customer-discovery/SKILL.md) | 首批客户、试用伙伴和社区发现 | 收集+分析+产出 | 首客筛选图 |
+| [unit-economics](skills/business/unit-economics/SKILL.md) | 定价约束与单件利润 | 分析+产出 | 单件贡献瀑布图 |
+| [pricing-strategy](skills/business/pricing-strategy/SKILL.md) | 定价与报价测试 | 收集+分析 | 价格区间图 |
+| [supplier-sourcing](skills/business/supplier-sourcing/SKILL.md) | 供应商询价与采购比较 | 收集+分析+产出 | 供应商比较矩阵 |
+| [cashflow-planning](skills/business/cashflow-planning/SKILL.md) | 现金流与备货资金管理 | 分析+产出 | 现金流折线图 |
+| [service-capacity](skills/business/service-capacity/SKILL.md) | 服务产能与报价可行性 | 分析+产出 | 服务产能图 |
+| [go-to-market](skills/launch/go-to-market/SKILL.md) | 上市、渠道与推广策略 | 分析+产出 | 市场进入路径图 |
+| [pitch-deck](skills/launch/pitch-deck/SKILL.md) | 商业路演与融资材料 | 产出 | 逐页路演分镜 |
+| [investor-research](skills/business/investor-research/SKILL.md) | 融资策略与投资人研究 | 收集+分析+产出 | 投资人匹配矩阵 |
+| [growth-experiment](skills/growth/growth-experiment/SKILL.md) | 增长实验与经营复盘 | 分析+产出 | 增长实验图 |
+| [north-star-metric](skills/growth/north-star-metric/SKILL.md) | 北极星指标 | 分析+产出 | 指标驱动树 |
+| [aha-moment](skills/growth/aha-moment/SKILL.md) | 关键价值体验分析 | 分析 | 首次成功路径图 |
+
+#### 06 内容创业
+
+| 技能 | 任务 | 功能 | 交付或过程示意 |
+|---|---|---|---|
+| [content-router](skills/content/content-router/SKILL.md) | 内容创业 Router | 调度 | 内容路由图 |
+| [content-planning](skills/content/content-planning/SKILL.md) | 内容策划与栏目规划 | 调度+产出 | 栏目内容日历 |
+| [audience-signals](skills/content/audience-signals/SKILL.md) | 受众问题与内容素材采集 | 收集 | 受众信号卡 |
+| [content-positioning](skills/content/content-positioning/SKILL.md) | 账号与栏目定位 | 分析+产出 | 账号定位图 |
+| [topic-selection](skills/content/topic-selection/SKILL.md) | 选题筛选与角度比较 | 分析+产出 | 选题优先矩阵 |
+| [content-production](skills/content/content-production/SKILL.md) | 多形式内容制作 | 产出 | 内容分镜与版式 |
+| [narrative-design](skills/content/narrative-design/SKILL.md) | 叙事结构与论证 | 分析+产出 | 叙事节奏图 |
+| [opening-hook](skills/content/opening-hook/SKILL.md) | 开场与第一屏 | 产出 | 开场分镜 |
+| [content-packaging](skills/content/content-packaging/SKILL.md) | 标题、封面与表达包装 | 产出 | 封面与版式对照 |
+| [content-review](skills/content/content-review/SKILL.md) | 事实、授权与表达审校 | 分析+产出 | 审校批注图 |
+| [case-study](skills/content/case-study/SKILL.md) | 项目案例整理 | 收集+分析+产出 | 案例时间线 |
+| [content-distribution](skills/content/content-distribution/SKILL.md) | 多平台改编与发布计划 | 产出 | 平台分发矩阵 |
+| [content-performance](skills/content/content-performance/SKILL.md) | 内容效果与受众反馈复盘 | 收集+分析+产出 | 内容效果漏斗 |
+| [content-monetization](skills/content/content-monetization/SKILL.md) | 内容变现与试单设计 | 分析+产出 | 变现路径图 |
 
 ## 许可
 

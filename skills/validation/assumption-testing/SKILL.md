@@ -1,16 +1,52 @@
 ---
 name: assumption-testing
-description: 识别并按优先级测试商业模式中的关键假设，用最低成本验证最危险的不确定性
-disable-model-invocation: true
+description: "假设识别与实验设计。当商业画布、方向或版本有重要未知项时使用。按影响和不确定性排序，记录目标人群、预期行为、分母、时窗、阈值依据、护栏及失败条件。"
 ---
 
-# Assumption Testing 🧪
+# 假设识别与实验设计
 
-关键假设测试。精益创业的核心环节：找出商业模式中「如果错了就全盘皆输」的假设，设计最低成本的实验去验证。
+精益创业 · 主责 · 分析+产出 · Think / Prove / Continue
 
----
+## 输入与适用范围
 
-## 执行流程
+取得一项待决定的投入、支撑它的假设及已有证据。缺基线时先设计基线采集，不凭空给出行业通用通过率。
+
+沿用项目已有材料和约束。任务边界清楚时直接完成，只询问会改变结果的缺项。记录来源、日期、适用人群和版本。分清事实、假设、已确认决策和未知，不把示例、估计或模拟当作真实数据。
+
+## 工作方法
+
+1. 按需求、可行性、经营收益与交付风险整理假设，优先选择一旦错误就会改变方向、同时缺少可靠证据的那项。
+2. 写明目标对象、条件、预期行为和反例，选择能区分相反解释的最小试验，记录招募方式、成本上限及干扰因素。
+3. 事前约定样本要求、观察窗口、分子分母、通过与停止阈值和保护指标，为通过、失败、证据不足分别指定动作。
+
+一次先做一个主实验。问题是否存在看过往行为，预约意向看页面，付费服务看人工试单，交互看 App，实体体验看实物。任何转化率都需本项目事前约定。
+
+## 有缺口才调用
+
+只选与本轮结果直接相关的项，已有合适材料就跳过。使用宿主提供的调用方式，或读取下列相对路径中的原文按其方法处理。缺少能力时列明未执行项。不要递归回调已处理同一问题的入口。跨板块仅委托所需片段，完成后交还主责。
+
+| 条件 | 技能 | 结果视图 |
+|---|---|---|
+| 需要检视用户、渠道、收入和成本是否自洽 | [`lean-canvas`](../../../skills/product/lean-canvas/SKILL.md) | 九格 Lean Canvas |
+| 已有可以被推翻的痛点假设 | [`problem-interview`](../../../skills/validation/problem-interview/SKILL.md) | 行为证据链 |
+| 测试定位、报价或真实行动意愿 | [`landing-page-mvp`](../../../skills/validation/landing-page-mvp/SKILL.md) | 首屏线框和转化漏斗 |
+| 人工可以先兑现服务价值 | [`concierge-mvp`](../../../skills/validation/concierge-mvp/SKILL.md) | 人工服务蓝图 |
+| 要确认用户能否独立完成并重复关键任务 | [`app-mvp`](../../../skills/validation/app-mvp/SKILL.md) | 交互原型与状态图 |
+| 佩戴、握持、功耗等风险必须借助实物观察 | [`hardware-prototype`](../../../skills/validation/hardware-prototype/SKILL.md) | 样机使用分镜 |
+
+## 交付与检查
+
+按影响和不确定性排序，记录目标人群、预期行为、分母、时窗、阈值依据、护栏及失败条件。
+
+核对试验即使得到负面结果也能指导决策。开始后改动条件须另记版本，不能事后移动阈值宣布通过。
+
+交付时附上**风险矩阵**。按影响与不确定性定位，突出首验假设、行为指标和反证。直接给出可见图形与简短文字说明。流程和结构用 SVG、Mermaid 或可读的图表。数值、文字与标签从证据绘制，标明单位、样本和未知。场景、外观和分镜在图片生成可用时生成并标注为概念示意。无图片能力时绘制线框或结构图，并列出尚未制作的素材。图形不得替代原始凭据或实测。
+
+用一句话说明结论、未验证项和停止原因。记录本轮实际用到的技能和未执行项。达到本次目标就停，禁止自动发信、同步、公开发布、下单、收款或部署，除非任务已明确授权相应动作。
+
+## 可选参考模板
+
+以下为原库方法示例，按需节选。示例数值、问题数量、推荐步骤与后续动作均非默认要求。以本任务、前述规则及真实样本为准。
 
 ### 第一步：假设挖掘
 
@@ -132,8 +168,8 @@ disable-model-invocation: true
 - ❌ 把相关性当因果性
 - ❌ 样本量太小就下结论（< 10 人的访谈 ≠ 市场调研结论，但可以给方向）
 
-## 推荐下一步
+## 方法参考
 
-→ `pivot-or-persevere`：根据实验结果做决策
-→ `problem-interview`：设计更高保真度的验证
-→ `landing-page-mvp`：定量验证价值主张
+- [phuryn · identify-assumptions-new](https://github.com/phuryn/pm-skills/blob/main/pm-product-discovery/skills/identify-assumptions-new/SKILL.md)
+- [phuryn · prioritize-assumptions](https://github.com/phuryn/pm-skills/blob/main/pm-product-discovery/skills/prioritize-assumptions/SKILL.md)
+- [phuryn · brainstorm-experiments-new](https://github.com/phuryn/pm-skills/blob/main/pm-product-discovery/skills/brainstorm-experiments-new/SKILL.md)

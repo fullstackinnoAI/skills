@@ -1,16 +1,49 @@
 ---
 name: lean-canvas
-description: 填写精益画布，用单页纸理清你的商业模式九大模块
-disable-model-invocation: true
+description: "精益画布与商业定义。当需要检视用户、渠道、收入和成本是否自洽时使用。从问题和人群填写九格，标注来源、风险和反证，未确认可留空。"
 ---
 
-# Lean Canvas 📋
+# 精益画布与商业定义
 
-精益画布。Ash Maurya 改编自 Business Model Canvas，专为创业者设计的单页商业模型工具。
+产品思维 · 主责 · 分析+产出 · Think / Prove / Continue
 
----
+## 输入与适用范围
 
-## 执行流程
+明确一项业务、一类首批客户及现有材料。不同付费方或渠道需要完全不同的经营逻辑时分别建画布，未知项留空注明。
+
+沿用项目已有材料和约束。任务边界清楚时直接完成，只询问会改变结果的缺项。记录来源、日期、适用人群和版本。分清事实、假设、已确认决策和未知，不把示例、估计或模拟当作真实数据。
+
+## 工作方法
+
+1. 填写客户细分、问题和独特价值主张，标出首批采用者、现有替代方式和用户能感知的结果，逐项关联证据或假设。
+2. 将解决方案逐项对应问题，补充获客渠道、收入来源和成本结构。对实物计入制造、渠道、退换和持续服务成本。
+3. 选出能反映核心行为的关键指标，说明难以复制的优势及依据。圈出最脆弱的假设，明确什么证据会改变画布。
+
+## 有缺口才调用
+
+只选与本轮结果直接相关的项，已有合适材料就跳过。使用宿主提供的调用方式，或读取下列相对路径中的原文按其方法处理。缺少能力时列明未执行项。不要递归回调已处理同一问题的入口。跨板块仅委托所需片段，完成后交还主责。
+
+| 条件 | 技能 | 结果视图 |
+|---|---|---|
+| 某个人群为什么需要这个产品仍不明确 | [`value-proposition`](../../../skills/product/value-proposition/SKILL.md) | 价值主张画布 |
+| 想比较价格、功能或换购理由 | [`competitive-analysis`](../../../skills/product/competitive-analysis/SKILL.md) | 替代方案矩阵 |
+| 换人群、品类、定价层或市场 | [`product-positioning`](../../../skills/product/product-positioning/SKILL.md) | 定位对比图 |
+| 确定销售渠道、选方案或报价变化 | [`unit-economics`](../../../skills/business/unit-economics/SKILL.md) | 单件贡献瀑布图 |
+| 商业画布、方向或版本有重要未知项 | [`assumption-testing`](../../../skills/validation/assumption-testing/SKILL.md) | 风险矩阵 |
+
+## 交付与检查
+
+从问题和人群填写九格，标注来源、风险和反证，未确认可留空。
+
+检查九格能否串起谁受益、谁付费、如何触达和能否持续交付。未经验证的优势或收入预测须显式保留为假设。
+
+交付时附上**九格 Lean Canvas**。按标准九格绘制，逐格标证据状态和最需验证的一项。直接给出可见图形与简短文字说明。流程和结构用 SVG、Mermaid 或可读的图表。数值、文字与标签从证据绘制，标明单位、样本和未知。场景、外观和分镜在图片生成可用时生成并标注为概念示意。无图片能力时绘制线框或结构图，并列出尚未制作的素材。图形不得替代原始凭据或实测。
+
+用一句话说明结论、未验证项和停止原因。记录本轮实际用到的技能和未执行项。达到本次目标就停，禁止自动发信、同步、公开发布、下单、收款或部署，除非任务已明确授权相应动作。
+
+## 可选参考模板
+
+以下为原库方法示例，按需节选。示例数值、问题数量、推荐步骤与后续动作均非默认要求。以本任务、前述规则及真实样本为准。
 
 ### 第一步：确认输入
 
@@ -100,7 +133,7 @@ disable-model-invocation: true
 - ❌ 把 lean canvas 当成「填一次就完事」的表格（它是活文档，每次用户访谈后更新）
 - ❌ 跳过「不公平优势」（很多人觉得难就空着）
 
-## 推荐下一步
+## 方法参考
 
-→ `value-proposition`：深化独特价值主张
-→ `assumption-testing`：验证高风险模块的假设
+- [ferdinandobons · startup-design](https://github.com/ferdinandobons/startup-skill/blob/a5f97c317b93caedbb49d28f20e9ec283b2ec087/startup-design/SKILL.md)
+- [samuelcastro · business-model](https://github.com/samuelcastro/startup-skills/blob/cea4ddfb2434038e896e7b738d6f51f7f34922a6/business-model/SKILL.md)

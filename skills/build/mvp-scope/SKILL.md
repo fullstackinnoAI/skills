@@ -1,16 +1,49 @@
 ---
 name: mvp-scope
-description: 精确定义 MVP 功能范围，用 KANO 模型和 MoSCoW 方法聚焦最小可行产品
-disable-model-invocation: true
+description: "MVP 功能取舍。当功能很多或尚未界定首轮投入时使用。围绕一个实验目标，列保留、暂缓、人工替代、必要约束与允许扩展的证据。"
 ---
 
-# MVP Scope Definition 🎯
+# MVP 功能取舍
 
-MVP 范围定义。从用户故事地图中砍掉一切不必要的东西，只保留验证核心假设所必需的功能。
+产品思维 · 主责 · 分析+产出 · Think / Build / Prove / Continue
 
----
+## 输入与适用范围
 
-## 执行流程
+取得要降低的风险、目标人群、核心结果、时间和资源限制。若多个目标互相争夺首版，先明确最影响决策的一项。
+
+沿用项目已有材料和约束。任务边界清楚时直接完成，只询问会改变结果的缺项。记录来源、日期、适用人群和版本。分清事实、假设、已确认决策和未知，不把示例、估计或模拟当作真实数据。
+
+## 工作方法
+
+1. 从用户获得结果的终点倒推所需步骤，标出不可缺少的交付能力、数据记录、异常恢复和必要的安全隐私约束。
+2. 逐项尝试删除、以人工替代或模拟，检查试验能否依旧回答原问题。按必需、可替代、延后和明确排除归类。
+3. 为保留范围写出端到端示例、通过条件、资源估计与首要依赖，说明删减影响及达到什么证据后才扩展范围。
+
+## 有缺口才调用
+
+只选与本轮结果直接相关的项，已有合适材料就跳过。使用宿主提供的调用方式，或读取下列相对路径中的原文按其方法处理。缺少能力时列明未执行项。不要递归回调已处理同一问题的入口。跨板块仅委托所需片段，完成后交还主责。
+
+| 条件 | 技能 | 结果视图 |
+|---|---|---|
+| 需要将任务切成可交付版本 | [`user-story-mapping`](../../../skills/product/user-story-mapping/SKILL.md) | 用户故事地图 |
+| 商业画布、方向或版本有重要未知项 | [`assumption-testing`](../../../skills/validation/assumption-testing/SKILL.md) | 风险矩阵 |
+| 范围已选，需要交设计、开发或测试 | [`product-requirements`](../../../skills/product/product-requirements/SKILL.md) | 产品流程与验收表 |
+| 产品承诺依赖实物、尺寸、接口、续航或特定成本 | [`hardware-requirements`](../../../skills/product/hardware-requirements/SKILL.md) | 系统框图 |
+| 咨询、培训、内容代制、设计外包、研发服务或长期顾问需要定义可销售的范围 | [`service-product-definition`](../../../skills/product/service-product-definition/SKILL.md) | 服务范围与验收图 |
+
+## 交付与检查
+
+围绕一个实验目标，列保留、暂缓、人工替代、必要约束与允许扩展的证据。
+
+验证最小版本既能完成一次任务也能收集有效信号。没有核心交付或无法区分成功与失败的版本需要重新切分。
+
+交付时附上**首版范围图**。分为首版、人工代替、暂缓和排除，标出各项要验证的风险。直接给出可见图形与简短文字说明。流程和结构用 SVG、Mermaid 或可读的图表。数值、文字与标签从证据绘制，标明单位、样本和未知。场景、外观和分镜在图片生成可用时生成并标注为概念示意。无图片能力时绘制线框或结构图，并列出尚未制作的素材。图形不得替代原始凭据或实测。
+
+用一句话说明结论、未验证项和停止原因。记录本轮实际用到的技能和未执行项。达到本次目标就停，禁止自动发信、同步、公开发布、下单、收款或部署，除非任务已明确授权相应动作。
+
+## 可选参考模板
+
+以下为原库方法示例，按需节选。示例数值、问题数量、推荐步骤与后续动作均非默认要求。以本任务、前述规则及真实样本为准。
 
 ### 第一步：汇集需求池
 
@@ -144,7 +177,7 @@ MVP 的唯一目的：用最低成本学习最有价值的信息
 - ❌ 把「以后再做」的功能设计进当前架构（YAGNI 原则）
 - ❌ 花太多时间「定义 MVP」而非「开始做 MVP」
 
-## 推荐下一步
+## 方法参考
 
-→ `sprint-zero`：启动 Sprint 0 准备工作
-→ `sprint-planning`：把 MVP 拆分为冲刺任务
+- [samuelcastro · mvp-stage.md](https://github.com/samuelcastro/startup-skills/blob/main/founder-playbook/references/mvp-stage.md)
+- [shawnpang · prd-writing](https://github.com/shawnpang/startup-founder-skills/blob/main/skills/prd-writing/SKILL.md)

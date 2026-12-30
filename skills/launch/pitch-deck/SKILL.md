@@ -1,16 +1,51 @@
 ---
 name: pitch-deck
-description: 融资路演 PPT 结构指导，讲好你的创业故事以获得投资
-disable-model-invocation: true
+description: "商业路演与融资材料。当已有项目事实，准备融资或商业展示时使用。给受众、时长、论据与资金用途，按需借叙事、开场和包装，交逐页结构、演讲稿及投资人问答。"
 ---
 
-# Pitch Deck 📊
+# 商业路演与融资材料
 
-融资路演 PPT。帮助你把创业故事讲给投资人听——不只是展示产品，是展示「为什么是你、为什么是现在」。
+创业经营 · 主责 · 产出 · Think / Build / Ship
 
----
+## 输入与适用范围
 
-## 执行流程
+明确听众、演讲时长、融资阶段、资金用途和可公开资料。缺少收入、用户或测试结果时保留待补位置，不编造趋势和背书。
+
+沿用项目已有材料和约束。任务边界清楚时直接完成，只询问会改变结果的缺项。记录来源、日期、适用人群和版本。分清事实、假设、已确认决策和未知，不把示例、估计或模拟当作真实数据。
+
+## 工作方法
+
+1. 从具体客户困境和现有替代切入，展示方案如何改变一次真实任务，再解释为什么现在可行、哪些能力已有证据、哪些仍在规划。
+2. 用可触达客户数与单客收入自下而上估算规模。列出竞争替代、获客路径、单位贡献、团队优势以及当前最关键的未解风险。
+3. 把融资需求对应到资金分配、可支撑期限和下一轮可验证里程碑。每页写一个结论，附图表建议、来源、讲述要点与可能追问。
+
+## 有缺口才调用
+
+只选与本轮结果直接相关的项，已有合适材料就跳过。使用宿主提供的调用方式，或读取下列相对路径中的原文按其方法处理。缺少能力时列明未执行项。不要递归回调已处理同一问题的入口。跨板块仅委托所需片段，完成后交还主责。
+
+| 条件 | 技能 | 结果视图 |
+|---|---|---|
+| 确定融资轮次、金额、用途与接触对象 | [`investor-research`](../../../skills/business/investor-research/SKILL.md) | 投资人匹配矩阵 |
+| 将付定金、尾款、制作费或回款有延迟 | [`cashflow-planning`](../../../skills/business/cashflow-planning/SKILL.md) | 现金流折线图 |
+| 故事散、主张无证据或路演逻辑断裂 | [`narrative-design`](../../../skills/content/narrative-design/SKILL.md) | 叙事节奏图 |
+| 需要让目标受众快速看懂重点 | [`opening-hook`](../../../skills/content/opening-hook/SKILL.md) | 开场分镜 |
+| 内容主体已定，需要适配媒介 | [`content-packaging`](../../../skills/content/content-packaging/SKILL.md) | 封面与版式对照 |
+| 真实项目交付后准备做内容、路演、课件或销售证明 | [`case-study`](../../../skills/content/case-study/SKILL.md) | 案例时间线 |
+| 拟对外发布或包含客户、指标、照片和产品承诺 | [`content-review`](../../../skills/content/content-review/SKILL.md) | 审校批注图 |
+
+## 交付与检查
+
+给受众、时长、论据与资金用途，按需借叙事、开场和包装，交逐页结构、演讲稿及投资人问答。
+
+核对全稿时间、币种、客户数口径和预测起点一致。意向书、试用、订单与已回款分开呈现，未经授权的客户标识不得展示。
+
+交付时附上**逐页路演分镜**。每页一个主张搭配证据图，生成图仅作故事场景，实测与预测分层。直接给出可见图形与简短文字说明。流程和结构用 SVG、Mermaid 或可读的图表。数值、文字与标签从证据绘制，标明单位、样本和未知。场景、外观和分镜在图片生成可用时生成并标注为概念示意。无图片能力时绘制线框或结构图，并列出尚未制作的素材。图形不得替代原始凭据或实测。
+
+用一句话说明结论、未验证项和停止原因。记录本轮实际用到的技能和未执行项。达到本次目标就停，禁止自动发信、同步、公开发布、下单、收款或部署，除非任务已明确授权相应动作。
+
+## 可选参考模板
+
+以下为原库方法示例，按需节选。示例数值、问题数量、推荐步骤与后续动作均非默认要求。以本任务、前述规则及真实样本为准。
 
 ### 第一步：确认融资阶段
 
@@ -163,8 +198,8 @@ disable-model-invocation: true
 - ❌ 数不跟踪（投资人都能看到你的数字经不起推敲）
 - ❌ PPT 文字太多（每页 3-5 个要点，其余用讲的）
 
-## 推荐下一步
+## 方法参考
 
-→ `competitive-analysis`：补充竞争格局分析
-→ `go-to-market`：补充市场进入策略
-→ `north-star-metric`：补充核心增长数据
+- [samuelcastro · fundraising](https://github.com/samuelcastro/startup-skills/blob/main/fundraising/SKILL.md)
+- [ferdinandobons · startup-design](https://github.com/ferdinandobons/startup-skill/blob/a5f97c317b93caedbb49d28f20e9ec283b2ec087/startup-design/SKILL.md)
+- [Superforge · value-pitch.md](https://github.com/takaoumehara/superforge-skill/blob/3f34a3ee30b7eb2da2d29dfb85864b932ab9e06d/skills/superforge-biz/references/value-pitch.md)
