@@ -33,6 +33,7 @@ description: "假设识别与实验设计。当商业画布、方向或版本有
 | 人工可以先兑现服务价值 | [`concierge-mvp`](../../../skills/validation/concierge-mvp/SKILL.md) | 人工服务蓝图 |
 | 要确认用户能否独立完成并重复关键任务 | [`app-mvp`](../../../skills/validation/app-mvp/SKILL.md) | 交互原型与状态图 |
 | 佩戴、握持、功耗等风险必须借助实物观察 | [`hardware-prototype`](../../../skills/validation/hardware-prototype/SKILL.md) | 样机使用分镜 |
+| 实验前要预演问题，模拟不算一次验证实验 | [`simulated-user-interviews`](../../../skills/ideation/simulated-user-interviews/SKILL.md) | 模拟访谈与反证矩阵 |
 
 ## 交付与检查
 

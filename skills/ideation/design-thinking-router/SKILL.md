@@ -34,6 +34,7 @@ description: "设计思维 Router。当想法、市场、用户或竞品问题�
 | 已有特定人群和任务，需要定位体验断点 | [`customer-journey-map`](../../../skills/ideation/customer-journey-map/SKILL.md) | 体验地图 |
 | 零散抱怨、需求混杂或问题被预设方案绑住 | [`problem-statement`](../../../skills/ideation/problem-statement/SKILL.md) | 问题树与 HMW |
 | 已经有问题，希望比较几种解法 | [`ideation-workshop`](../../../skills/ideation/ideation-workshop/SKILL.md) | 方案对照板 |
+| 明确要求多角色模拟访谈或提纲预演 | [`simulated-user-interviews`](../../../skills/ideation/simulated-user-interviews/SKILL.md) | 模拟访谈与反证矩阵 |
 
 ## 交付与检查
 

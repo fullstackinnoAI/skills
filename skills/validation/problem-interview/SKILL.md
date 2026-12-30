@@ -13,6 +13,10 @@ description: "真实问题验证访谈。当已有可以被推翻的痛点假设
 
 沿用项目已有材料和约束。任务边界清楚时直接完成，只询问会改变结果的缺项。记录来源、日期、适用人群和版本。分清事实、假设、已确认决策和未知，不把示例、估计或模拟当作真实数据。
 
+## 证据边界
+
+模拟角色、模型推测和角色扮演的引语另存为假设。不得进入真人访谈人数、痛点频次、付费率或验证评分。可以借用模拟产生的问题，再向真人核查。
+
 ## 工作方法
 
 1. 招募最近遇到相关任务的人，也覆盖未感到困扰或放弃解决的人。先征得同意，再从上次发生的事件问起。
@@ -27,6 +31,7 @@ description: "真实问题验证访谈。当已有可以被推翻的痛点假设
 |---|---|---|
 | 用户对象已明确但缺试用者、门店或渠道商 | [`first-customer-discovery`](../../../skills/business/first-customer-discovery/SKILL.md) | 首客筛选图 |
 | 已有访谈、评论、市场材料或售后工单 | [`research-synthesis`](../../../skills/spark/research-synthesis/SKILL.md) | 证据矩阵 |
+| 只想预演访谈、寻找盲点，尚无真人访谈 | [`simulated-user-interviews`](../../../skills/ideation/simulated-user-interviews/SKILL.md) | 模拟访谈与反证矩阵 |
 
 ## 交付与检查
 

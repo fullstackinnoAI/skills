@@ -10,12 +10,12 @@ h1,h2,h3,p{margin:0}h1{font-size:clamp(27px,2.5vw,37px);letter-spacing:-.8px}h2{
 </style></head><body>
 <header><div><div class="brand"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="#0d6f60" d="M2 9 16 2l14 7-14 7zM2 16l5-2.5 9 4.5 9-4.5 5 2.5-14 7zM2 23l5-2.5 9 4.5 9-4.5 5 2.5-14 7z"/></svg>Fullstackinno <span class="muted headerlabel"> / Skills</span></div>
 <div class="nav" id="nav"><button data-page="0" class="on">架构地图</button><button data-page="1">调度实验室</button><button data-page="2">图解示例</button></div><button id="print" class="compact">打印当前视图</button></div></header>
-<div class="wrap"><div class="intro between"><div><h1 id="title">全栈创业技能地图</h1><div id="subtitle" class="muted">选择板块，沿调用关系查看每个 Skill 的工作方法和完整原文。</div></div><div class="counter"><div><b>83</b><span>技能</span></div><div><b>6</b><span>板块</span></div><div><b>66</b><span>含可视化交付</span></div></div></div>
+<div class="wrap"><div class="intro between"><div><h1 id="title">全栈创业技能地图</h1><div id="subtitle" class="muted">选择板块，沿调用关系查看每个 Skill 的工作方法和完整原文。</div></div><div class="counter"><div><b>84</b><span>技能</span></div><div><b>6</b><span>板块</span></div><div><b>67</b><span>含可视化交付</span></div></div></div>
 <div class="work"><div class="workspace">
 <div id="catalog"><div class="card map"><button class="root" data-area="0">Fullstackinno Router<small>创业总控 · 判断任务和证据缺口</small></button>
 <svg class="wires" viewBox="0 0 600 32" preserveAspectRatio="none" aria-hidden="true"><path d="M300 0V32 M100 32V21Q100 14 108 14H492Q500 14 500 21V32" stroke="#669e94" stroke-width="1.4" fill="none"/></svg>
 <div class="areas" id="areas"></div>
-<div class="subline"><button data-area="0">00 公共能力 · 9</button><button data-area="-1">全部 83 项</button><span class="muted">六个板块平级，按需协作</span></div></div>
+<div class="subline"><button data-area="0">00 公共能力 · 9</button><button data-area="-1">全部 84 项</button><span class="muted">六个板块平级，按需协作</span></div></div>
 <div class="card" style="margin-top:14px"><div class="between"><h3 id="listTitle"></h3><button id="reset" class="compact">清除筛选</button></div>
 <div class="search"><input id="q" type="search" placeholder="全库搜索，如 服务产品定义、HMW、DESIGN.md" aria-label="搜索全部技能"><select id="phase" aria-label="阶段"><option value="">全部阶段</option></select><select id="kind" aria-label="工作类型"><option value="">全部功能</option></select><select id="role" aria-label="层级"><option value="">全部层级</option></select></div><div id="list" class="list"></div></div></div>
 <div id="lab" class="card lab" hidden></div><div id="gallery" class="card" hidden></div>
@@ -42,6 +42,7 @@ function part(text,start,end){return esc(text.split(start)[1]?.split(end)[0].tri
 function detail(){
  const r=get(current),md=DOC[r.id],report=md.split('## 交付与检查\n\n')[1].split('\n\n');
  let h='<div class="between"><span class="eyebrow">'+num(r.idx)+' / '+C.blocks[r.sec]+'</span>'+tag(r.change==='新增'?'本版新增':'原有 · '+r.change,r.change==='新增'?'gold':'accent')+'</div><h2>'+esc(r.cn)+'</h2><code class="id">'+r.id+'</code><div class="tags">'+tag(r.role,'accent')+tag(r.kind,'accent')+r.phases.map(p=>tag(p)).join('')+'</div><div class="buttons"><button class="primary" data-sim="'+current+'">查看调用路径</button><button data-show="'+r.sec+'">查看所属板块</button></div>';
+ if(r.id==='simulated-user-interviews')h+='<div class="sample"><a href="../skills/ideation/simulated-user-interviews/scripts/panel.html" target="_blank" rel="noopener">打开模拟访谈工作台</a>　<a href="../skills/ideation/simulated-user-interviews/assets/Fullstackinno-User-Validation.xlsx" download>下载用户验证表</a><br>需先解压完整仓库。直接打开页面可导出任务，联动模型请先配置本地服务。</div>';
  h+='<div class="tabs">'+['工作方法','SKILL.md 原文','调用关系'].map((t,i)=>'<button class="'+(i===tab?'on':'')+'" data-tab="'+i+'">'+t+'</button>').join('')+'</div>';
  if(tab===0){
    h+='<div class="sample"><div class="eyebrow">何时调用</div>'+esc(r.trigger)+'</div><div class="group"><h3>最小输入</h3>'+part(md,'## 输入与适用范围','\n\n沿用')+'</div><div class="group"><h3>工作步骤</h3><ol class="steps">'+part(md,'## 工作方法','\n\n').split('\n').map(t=>'<li>'+t.replace(/^[123]\. /,'')+'</li>').join('')+'</ol></div>';

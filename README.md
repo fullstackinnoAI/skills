@@ -1,28 +1,40 @@
 # Fullstackinno Skills
 
-面向软件、智能硬件、服务和内容创业的 83 项可组合方法。每次选择能够解决当前问题的最少步骤。
+面向软件、智能硬件、服务和内容创业的 84 项可组合方法。每次选择能够解决当前问题的最少步骤。
 
 ## 一句话启动 Fullstackinno Skills
 
 复制下面整句话，粘贴到 Codex 或 ChatGPT。已有项目背景时可直接发送，新对话中也可以在后面加上你的想法，例如「我想做一款语音输入键盘，先帮我验证谁需要它」。
 
 ```text
-请阅读 https://github.com/fullstackinnoAI/skills/blob/e5cab9483663d8c365ab587ba8b9b3505d8758ac/skills/meta/fullstackinno-router/SKILL.md 并按全栈创业总控的指引，结合当前对话和项目资料，按需选用同版本的技能，完成最重要的下一步并用图文说明结果和依据，目标不清时先问我，无法读取文件时请明确说明。
+请阅读 https://github.com/fullstackinnoAI/skills/blob/feat/skills-visual-router-83/skills/meta/fullstackinno-router/SKILL.md 并按全栈创业总控的指引，结合当前对话和项目资料，按需选用同版本的技能，完成最重要的下一步并用图文说明结果和依据，目标不清时先问我，无法读取文件时请明确说明。
 ```
 
-这条提示词指向包含 83 个 Skills 的固定版本。若当前对话无法访问 GitHub，可将该版本的仓库文件提供给助手，再让它从 `skills/meta/fullstackinno-router/SKILL.md` 开始。
+这条提示词指向包含 84 个 Skills 的开发分支。若当前对话无法访问 GitHub，可将该版本的仓库文件提供给助手，再让它从 `skills/meta/fullstackinno-router/SKILL.md` 开始。
+
+## 模拟用户调研与访谈
+
+先问清要研究的人群，再让 5–10 个独立角色用相同的问题演练。每席参考一条去标识的行为，也可明确选择纯虚构练习。角色的收入、家庭、偏好、性格和 MBTI 都标为假设。模拟回答用于发现反例与改进访谈，真人验证独立记录。
+
+[查看技能](skills/ideation/simulated-user-interviews/SKILL.md) · [六页用户验证表](skills/ideation/simulated-user-interviews/assets/Fullstackinno-User-Validation.xlsx) · [启动与配置](skills/ideation/simulated-user-interviews/references/operations.md)
+
+下载并解压完整仓库，打开 [访谈工作台](skills/ideation/simulated-user-interviews/scripts/panel.html)。离线可导出多 Bot 任务书。配套本地服务可批量请求本机模型，或经本轮授权触发已配置的 Grok Bot Routine，后者需从会话导入回答。
+
+```text
+请读取 https://github.com/fullstackinnoAI/skills/blob/feat/skills-visual-router-83/skills/ideation/simulated-user-interviews/SKILL.md 并启动模拟用户访谈，先问我想调研谁、想验证什么，再核对 5 条来自不同人的公开亲历记录，每席独立模拟并给出用户验证表和真人追问，缺样就说明，不用虚构回答充当真人证据。
+```
 
 ## 先看交互地图
 
 将仓库下载并解压，使用浏览器打开 [docs/explorer.html](docs/explorer.html)。保留相邻的概念插图。页面离线运行，不会读取账号或发送输入。
 
 - **架构地图** 可在六个板块与公共能力之间切换。按阶段、功能或层级筛选，查看工作方法、SKILL.md 完整原文和上下游。
-- **调度实验室** 提供 13 个任务场景和所有单项入口。选择缺口，逐步查看实际规则计算的路径、跳过项及交回位置，可导出 JSON 或执行说明。
+- **调度实验室** 提供 14 个任务场景和所有单项入口。选择缺口，逐步查看实际规则计算的路径、跳过项及交回位置，可导出 JSON 或执行说明。
 - **图解示例** 展示概念图、交互状态、画布、用户旅程、单件贡献和服务验收。示例为假设，未做样机测试。
 
 ## 使用方式
 
-直接指定下方的技能名，或使用 fullstackinno-router 从现有证据开始。宿主可能为名称添加命名空间。已知任务可跳过总控，未知任务选一个主责板块。缺资料可先形成取证计划。AI 实际执行取决于宿主与授权，浏览器及命令行只规划调用，不运行模型、部署或发布。
+直接指定下方的技能名，或使用 fullstackinno-router 从现有证据开始。宿主可能为名称添加命名空间。已知任务可跳过总控，未知任务选一个主责板块。缺资料可先形成取证计划。AI 实际执行取决于宿主与授权，交互地图及路由命令只规划调用，不运行模型、部署或发布。
 
 ```mermaid
 flowchart TD
@@ -54,6 +66,7 @@ flowchart TD
 本库新增的本地工具只使用标准库。运行命令无需安装依赖。示例中 --direct 跳过外围调度，--none 清空可选项。
 
 ```sh
+node scripts/route.cjs panel
 node scripts/route.cjs hardware
 node scripts/route.cjs risk app-mvp
 node scripts/route.cjs pitch opening-hook
@@ -89,6 +102,7 @@ python scripts/build_explorer.py
 | [market-research](skills/ideation/market-research/SKILL.md) | 市场调研与规模估算 | 收集+分析+产出 | 市场规模图 |
 | [competitive-analysis](skills/product/competitive-analysis/SKILL.md) | 竞品和替代方案分析 | 收集+分析+产出 | 替代方案矩阵 |
 | [user-persona](skills/ideation/user-persona/SKILL.md) | 用户画像制定 | 分析+产出 | 行为画像卡 |
+| [simulated-user-interviews](skills/ideation/simulated-user-interviews/SKILL.md) | 模拟用户调研与访谈 | 收集+分析+产出 | 模拟访谈与反证矩阵 |
 | [empathy-interview](skills/ideation/empathy-interview/SKILL.md) | 探索性用户访谈 | 收集+产出 | 访谈时间轴 |
 | [review-mining](skills/ideation/review-mining/SKILL.md) | 竞品评价挖掘 | 收集+分析 | 评论分布图 |
 | [customer-journey-map](skills/ideation/customer-journey-map/SKILL.md) | 用户体验地图绘制 | 分析+产出 | 体验地图 |

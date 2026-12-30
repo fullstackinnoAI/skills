@@ -40,6 +40,7 @@ description: "想法阶段枢纽。当只有点子、多条路径或方向不清
 | 已经有问题，希望比较几种解法 | [`ideation-workshop`](../../../skills/ideation/ideation-workshop/SKILL.md) | 方案对照板 |
 | 需要检视用户、渠道、收入和成本是否自洽 | [`lean-canvas`](../../../skills/product/lean-canvas/SKILL.md) | 九格 Lean Canvas |
 | 商业画布、方向或版本有重要未知项 | [`assumption-testing`](../../../skills/validation/assumption-testing/SKILL.md) | 风险矩阵 |
+| 要先演练几种使用情境，不能当作需求验证 | [`simulated-user-interviews`](../../../skills/ideation/simulated-user-interviews/SKILL.md) | 模拟访谈与反证矩阵 |
 
 ## 交付与检查
 

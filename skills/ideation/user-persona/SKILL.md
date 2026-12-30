@@ -31,6 +31,7 @@ description: "用户画像制定。当需要知道谁在什么场景遇到问题
 | 已有特定人群和任务，需要定位体验断点 | [`customer-journey-map`](../../../skills/ideation/customer-journey-map/SKILL.md) | 体验地图 |
 | 已有可以被推翻的痛点假设 | [`problem-interview`](../../../skills/validation/problem-interview/SKILL.md) | 行为证据链 |
 | 用户对象已明确但缺试用者、门店或渠道商 | [`first-customer-discovery`](../../../skills/business/first-customer-discovery/SKILL.md) | 首客筛选图 |
+| 已有目标画像，需模拟不同情境并寻找反例 | [`simulated-user-interviews`](../../../skills/ideation/simulated-user-interviews/SKILL.md) | 模拟访谈与反证矩阵 |
 
 ## 交付与检查
 
